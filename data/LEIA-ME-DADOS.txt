@@ -1,0 +1,2 @@
+Coloque aqui arquivos .csv, .txt, .tsv, .xlsx, .json e .db.
+Os exemplos distribuidos com o BGR tambem sao copiados para esta pasta.

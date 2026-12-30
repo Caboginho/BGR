@@ -1,0 +1,134 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+class BaseBlock {
+  +get_texto()
+  +set_property()
+  +exigir_texto()
+  +normalizar_caminho_r()
+  +generate_r_code()
+}
+
+class PlotBlock {
+  +IS_PLOT_NODE
+}
+
+class LoadCSVNode
+class LoadXLSXNode
+class LoadExcelNode
+class LoadJSONNode
+class LoadSQLNode
+class LoadAPINode
+class LoadGoogleSheetsNode
+class ScatterPlotNode
+class HistogramNode
+class DescriptiveStatsNode
+class ExportTableCSVNode
+
+BaseBlock <|-- PlotBlock
+BaseBlock <|-- LoadCSVNode
+BaseBlock <|-- LoadXLSXNode
+LoadXLSXNode <|-- LoadExcelNode
+BaseBlock <|-- LoadJSONNode
+BaseBlock <|-- LoadSQLNode
+BaseBlock <|-- LoadAPINode
+BaseBlock <|-- LoadGoogleSheetsNode
+PlotBlock <|-- ScatterPlotNode
+PlotBlock <|-- HistogramNode
+BaseBlock <|-- DescriptiveStatsNode
+BaseBlock <|-- ExportTableCSVNode
+
+class StatBlocksMainWindow {
+  +graph
+  +_ui_language
+  +_r_backend
+  +_run_state
+  +_set_status()
+  +_tr()
+}
+
+class ApplicationContext {
+  +bind_to_window()
+}
+
+class PipelineManager {
+  +gerar_script()
+  +gerar_script_reprodutivel()
+  +salvar_script()
+}
+
+class PipelineExecutionService {
+  +executar_pipeline()
+  +executar_pipeline_com_nos()
+  +start_r_process()
+}
+
+class PreviewService {
+  +ler_dataframe_preview()
+  +gerar_preview_png()
+  +render_plot_for_node()
+  +render_table_for_node()
+  +render_stats_for_node()
+}
+
+class RRuntimeService {
+  +backend_execucao_r()
+  +start_r_process()
+  +garantir_dependencias_r()
+  +instalar_pacotes_ausentes()
+}
+
+class ExportService {
+  +exportar_r_reprodutivel()
+  +exportar_pacote_reprodutivel()
+  +exportar_rmarkdown_reprodutivel()
+}
+
+class ProjectService {
+  +novo_projeto()
+  +abrir_pipeline()
+  +salvar_pipeline()
+  +salvar_template_pipeline()
+}
+
+class NodeRegistryService {
+  +registrar_blocos_manuais()
+  +metadados_no()
+  +campos_combo()
+  +regras_validacao()
+}
+
+class DataContextService {
+  +perfil_colunas_contexto()
+  +autofill_plot_params()
+  +atualizar_combos_para_no()
+}
+
+class PackageService {
+  +gerar_blocos_auto()
+  +carregar_pacote()
+  +sincronizar_blocos_auto_com_pacotes()
+}
+
+class UserDataService {
+  +garantir_diretorio_dados_usuario()
+  +copiar_bases_exemplo_para_dados_usuario()
+  +caminho_exportacao_padrao()
+}
+
+ApplicationContext --> StatBlocksMainWindow : injeta dependencias
+StatBlocksMainWindow --> PipelineExecutionService : aciona execucao
+StatBlocksMainWindow --> PreviewService : sincroniza preview
+StatBlocksMainWindow --> ExportService : solicita exportacao
+StatBlocksMainWindow --> ProjectService : persistencia de sessao
+StatBlocksMainWindow --> PackageService : extensao por pacotes
+StatBlocksMainWindow --> NodeRegistryService : metadados de blocos
+StatBlocksMainWindow --> DataContextService : contexto tabular
+PipelineExecutionService --> PipelineManager : gera script R
+PipelineExecutionService --> RRuntimeService : executa script R
+PipelineExecutionService --> PreviewService : gera artefatos de preview
+PreviewService --> DataContextService : usa contexto de dados
+ExportService --> UserDataService : grava artefatos
+ProjectService --> UserDataService : grava pipelines
+PackageService --> NodeRegistryService : registra tipos
+@enduml

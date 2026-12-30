@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.r-library/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+release/
+output/
+dados_usuario/
+*.db
+*.sqlite*

@@ -1,0 +1,1446 @@
+{
+  "package": "grDevices",
+  "package_version": "4.5.1",
+  "generated_at": "2026-03-23T12:35:40.857573",
+  "functions": [
+    {
+      "name": "adjustcolor",
+      "args": [
+        "col",
+        "alpha.f",
+        "red.f",
+        "green.f",
+        "blue.f",
+        "offset",
+        "transform"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "as.graphicsAnnot",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "as.raster",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "axisTicks",
+      "args": [
+        "usr",
+        "log",
+        "axp",
+        "nint"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "bitmap",
+      "args": [
+        "file",
+        "type",
+        "height",
+        "width",
+        "res",
+        "units",
+        "pointsize",
+        "taa",
+        "gaa"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "bmp",
+      "args": [
+        "filename",
+        "width",
+        "height",
+        "units",
+        "pointsize",
+        "bg",
+        "res",
+        "family",
+        "restoreConsole",
+        "type",
+        "antialias",
+        "symbolfamily"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "boxplot.stats",
+      "args": [
+        "x",
+        "coef",
+        "do.conf",
+        "do.out"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "bringToTop",
+      "args": [
+        "which",
+        "stay"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cairo_pdf",
+      "args": [
+        "filename",
+        "width",
+        "height",
+        "pointsize",
+        "onefile",
+        "family",
+        "bg",
+        "antialias",
+        "fallback_resolution",
+        "symbolfamily"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Exportacao"
+    },
+    {
+      "name": "cairo_ps",
+      "args": [
+        "filename",
+        "width",
+        "height",
+        "pointsize",
+        "onefile",
+        "family",
+        "bg",
+        "antialias",
+        "fallback_resolution",
+        "symbolfamily"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cairoSymbolFont",
+      "args": [
+        "family",
+        "usePUA"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "check.options",
+      "args": [
+        "new",
+        "name.opt",
+        "reset",
+        "assign.opt",
+        "envir",
+        "check.attributes",
+        "override.check"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "chull",
+      "args": [
+        "x",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "CIDFont",
+      "args": [
+        "family",
+        "cmap",
+        "cmapEncoding",
+        "pdfresource"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cm",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cm.colors",
+      "args": [
+        "n",
+        "alpha",
+        "rev"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "col2rgb",
+      "args": [
+        "col",
+        "alpha"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "colorConverter",
+      "args": [
+        "toXYZ",
+        "fromXYZ",
+        "name",
+        "white",
+        "vectorized"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "colorRamp",
+      "args": [
+        "colors",
+        "bias",
+        "space",
+        "interpolate",
+        "alpha"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "colorRampPalette",
+      "args": [
+        "colors"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "colors",
+      "args": [
+        "distinct"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "colours",
+      "args": [
+        "distinct"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "contourLines",
+      "args": [
+        "x",
+        "y",
+        "z",
+        "nlevels",
+        "levels"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "convertColor",
+      "args": [
+        "color",
+        "from",
+        "to",
+        "from.ref.white",
+        "to.ref.white",
+        "scale.in",
+        "scale.out",
+        "clip"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "densCols",
+      "args": [
+        "x",
+        "y",
+        "nbin",
+        "bandwidth",
+        "colramp"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dev.capabilities",
+      "args": [
+        "what"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dev.capture",
+      "args": [
+        "native"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dev.control",
+      "args": [
+        "displaylist"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dev.copy",
+      "args": [
+        "device",
+        "which"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dev.copy2eps",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dev.copy2pdf",
+      "args": [
+        "out.type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Exportacao"
+    },
+    {
+      "name": "dev.cur",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dev.flush",
+      "args": [
+        "level"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dev.hold",
+      "args": [
+        "level"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dev.interactive",
+      "args": [
+        "orNone"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dev.list",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dev.new",
+      "args": [
+        "noRStudioGD"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dev.next",
+      "args": [
+        "which"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dev.off",
+      "args": [
+        "which"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dev.prev",
+      "args": [
+        "which"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dev.print",
+      "args": [
+        "device"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dev.set",
+      "args": [
+        "which"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dev.size",
+      "args": [
+        "units"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dev2bitmap",
+      "args": [
+        "file",
+        "type",
+        "height",
+        "width",
+        "res",
+        "units",
+        "pointsize",
+        "method",
+        "taa",
+        "gaa"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "devAskNewPage",
+      "args": [
+        "ask"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "deviceIsInteractive",
+      "args": [
+        "name"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "embedFonts",
+      "args": [
+        "file",
+        "format",
+        "outfile",
+        "fontpaths",
+        "options"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "embedGlyphs",
+      "args": [
+        "file",
+        "glyphInfo",
+        "outfile",
+        "options"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "extendrange",
+      "args": [
+        "x",
+        "r",
+        "f"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getGraphicsEvent",
+      "args": [
+        "prompt",
+        "onMouseDown",
+        "onMouseMove",
+        "onMouseUp",
+        "onKeybd",
+        "onIdle",
+        "consolePrompt"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getGraphicsEventEnv",
+      "args": [
+        "which"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "glyphAnchor",
+      "args": [
+        "value",
+        "label"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "glyphFont",
+      "args": [
+        "file",
+        "index",
+        "family",
+        "weight",
+        "style",
+        "PSname"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "glyphFontList",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "glyphHeight",
+      "args": [
+        "h",
+        "label",
+        "bottom"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "glyphHeightBottom",
+      "args": [
+        "h",
+        "label"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "glyphInfo",
+      "args": [
+        "id",
+        "x",
+        "y",
+        "font",
+        "size",
+        "fontList",
+        "width",
+        "height",
+        "hAnchor",
+        "vAnchor",
+        "col",
+        "rot"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "glyphJust",
+      "args": [
+        "just"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "glyphWidth",
+      "args": [
+        "w",
+        "label",
+        "left"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "glyphWidthLeft",
+      "args": [
+        "w",
+        "label"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "graphics.off",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "gray",
+      "args": [
+        "level",
+        "alpha"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "gray.colors",
+      "args": [
+        "n",
+        "start",
+        "end",
+        "gamma",
+        "alpha",
+        "rev"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "grey",
+      "args": [
+        "level",
+        "alpha"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "grey.colors",
+      "args": [
+        "n",
+        "start",
+        "end",
+        "gamma",
+        "alpha",
+        "rev"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "grSoftVersion",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "hcl",
+      "args": [
+        "h",
+        "c",
+        "l",
+        "alpha",
+        "fixup"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "hcl.colors",
+      "args": [
+        "n",
+        "palette",
+        "alpha",
+        "rev",
+        "fixup"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "hcl.pals",
+      "args": [
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "heat.colors",
+      "args": [
+        "n",
+        "alpha",
+        "rev"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "hsv",
+      "args": [
+        "h",
+        "s",
+        "v",
+        "alpha"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is.raster",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "jpeg",
+      "args": [
+        "filename",
+        "width",
+        "height",
+        "units",
+        "pointsize",
+        "quality",
+        "bg",
+        "res",
+        "family",
+        "restoreConsole",
+        "type",
+        "antialias",
+        "symbolfamily"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "make.rgb",
+      "args": [
+        "red",
+        "green",
+        "blue",
+        "name",
+        "white",
+        "gamma"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "msgWindow",
+      "args": [
+        "type",
+        "which"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "n2mfrow",
+      "args": [
+        "nr.plots",
+        "asp"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "nclass.FD",
+      "args": [
+        "x",
+        "digits"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "nclass.scott",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "nclass.Sturges",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "palette",
+      "args": [
+        "value"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "palette.colors",
+      "args": [
+        "n",
+        "palette",
+        "alpha",
+        "recycle",
+        "names"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "palette.pals",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "pdf",
+      "args": [
+        "file",
+        "width",
+        "height",
+        "onefile",
+        "family",
+        "title",
+        "fonts",
+        "version",
+        "paper",
+        "encoding",
+        "bg",
+        "fg",
+        "pointsize",
+        "pagecentre",
+        "colormodel",
+        "useDingbats",
+        "useKerning",
+        "fillOddEven",
+        "compress",
+        "timestamp",
+        "producer",
+        "author"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Exportacao"
+    },
+    {
+      "name": "pdf.options",
+      "args": [
+        "reset"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Exportacao"
+    },
+    {
+      "name": "pdfFonts",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Exportacao"
+    },
+    {
+      "name": "pictex",
+      "args": [
+        "file",
+        "width",
+        "height",
+        "debug",
+        "bg",
+        "fg"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "png",
+      "args": [
+        "filename",
+        "width",
+        "height",
+        "units",
+        "pointsize",
+        "bg",
+        "res",
+        "family",
+        "restoreConsole",
+        "type",
+        "antialias",
+        "symbolfamily"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "postscript",
+      "args": [
+        "file",
+        "onefile",
+        "family",
+        "title",
+        "fonts",
+        "encoding",
+        "bg",
+        "fg",
+        "width",
+        "height",
+        "horizontal",
+        "pointsize",
+        "paper",
+        "pagecentre",
+        "print.it",
+        "command",
+        "colormodel",
+        "useKerning",
+        "fillOddEven"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "postscriptFonts",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "ps.options",
+      "args": [
+        "reset",
+        "override.check"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rainbow",
+      "args": [
+        "n",
+        "s",
+        "v",
+        "start",
+        "end",
+        "alpha",
+        "rev"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "recordGraphics",
+      "args": [
+        "expr",
+        "list",
+        "env"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "recordPlot",
+      "args": [
+        "load",
+        "attach"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "replayPlot",
+      "args": [
+        "x",
+        "reloadPkgs"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "rgb",
+      "args": [
+        "red",
+        "green",
+        "blue",
+        "alpha",
+        "names",
+        "maxColorValue"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rgb2hsv",
+      "args": [
+        "r",
+        "g",
+        "b",
+        "maxColorValue"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "savePlot",
+      "args": [
+        "filename",
+        "type",
+        "device",
+        "restoreConsole"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "setEPS",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setGraphicsEventEnv",
+      "args": [
+        "which",
+        "env"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setGraphicsEventHandlers",
+      "args": [
+        "which"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setPS",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "svg",
+      "args": [
+        "filename",
+        "width",
+        "height",
+        "pointsize",
+        "onefile",
+        "family",
+        "bg",
+        "antialias",
+        "symbolfamily"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "terrain.colors",
+      "args": [
+        "n",
+        "alpha",
+        "rev"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "tiff",
+      "args": [
+        "filename",
+        "width",
+        "height",
+        "units",
+        "pointsize",
+        "compression",
+        "bg",
+        "res",
+        "family",
+        "restoreConsole",
+        "type",
+        "antialias",
+        "symbolfamily"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "topo.colors",
+      "args": [
+        "n",
+        "alpha",
+        "rev"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "trans3d",
+      "args": [
+        "x",
+        "y",
+        "z",
+        "pmat",
+        "continuous",
+        "verbose"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "Type1Font",
+      "args": [
+        "family",
+        "metrics",
+        "encoding"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "win.graph",
+      "args": [
+        "width",
+        "height",
+        "pointsize"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "win.metafile",
+      "args": [
+        "filename",
+        "width",
+        "height",
+        "pointsize",
+        "family",
+        "restoreConsole",
+        "xpinch",
+        "ypinch"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "win.print",
+      "args": [
+        "width",
+        "height",
+        "pointsize",
+        "printer",
+        "family",
+        "antialias",
+        "restoreConsole"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "windows",
+      "args": [
+        "width",
+        "height",
+        "pointsize",
+        "record",
+        "rescale",
+        "xpinch",
+        "ypinch",
+        "bg",
+        "canvas",
+        "gamma",
+        "xpos",
+        "ypos",
+        "buffered",
+        "title",
+        "restoreConsole",
+        "clickToConfirm",
+        "fillOddEven",
+        "family",
+        "antialias"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "windows.options",
+      "args": [
+        "reset"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "windowsFont",
+      "args": [
+        "family"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "windowsFonts",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "x11",
+      "args": [
+        "display",
+        "width",
+        "height",
+        "pointsize",
+        "gamma",
+        "bg",
+        "canvas",
+        "fonts",
+        "family",
+        "xpos",
+        "ypos",
+        "title",
+        "type",
+        "antialias",
+        "symbolfamily"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "X11",
+      "args": [
+        "display",
+        "width",
+        "height",
+        "pointsize",
+        "gamma",
+        "bg",
+        "canvas",
+        "fonts",
+        "family",
+        "xpos",
+        "ypos",
+        "title",
+        "type",
+        "antialias",
+        "symbolfamily"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "xfig",
+      "args": [
+        "file",
+        "onefile",
+        "encoding",
+        "paper",
+        "horizontal",
+        "width",
+        "height",
+        "family",
+        "pointsize",
+        "bg",
+        "fg",
+        "pagecentre",
+        "defaultfont",
+        "textspecial"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "xy.coords",
+      "args": [
+        "x",
+        "y",
+        "xlab",
+        "ylab",
+        "log",
+        "recycle",
+        "setLab"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "xyTable",
+      "args": [
+        "x",
+        "y",
+        "digits"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "xyz.coords",
+      "args": [
+        "x",
+        "y",
+        "z",
+        "xlab",
+        "ylab",
+        "zlab",
+        "log",
+        "recycle",
+        "setLab"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    }
+  ]
+}

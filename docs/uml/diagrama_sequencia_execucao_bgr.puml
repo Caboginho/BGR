@@ -1,0 +1,32 @@
+@startuml
+actor Usuario
+participant "StatBlocksMainWindow" as Window
+participant "PipelineExecutionService" as Exec
+participant "PipelineValidationService" as Validation
+participant "PipelineManager" as Pipeline
+participant "RRuntimeService" as Runtime
+participant "R" as R
+participant "PreviewService" as Preview
+participant "ExecutionArtifactService" as Cache
+participant "ResultsController" as Results
+
+Usuario -> Window : clicar Run
+Window -> Exec : executar_pipeline()
+Exec -> Validation : validar nos e conexoes
+Validation --> Exec : OK ou lista de erros
+
+alt pipeline invalido
+  Exec -> Results : mostrar_erros_pipeline(erros)
+else pipeline valido
+  Exec -> Pipeline : gerar_script(nodes, "pdf")
+  Pipeline --> Exec : script R do pipeline
+  Exec -> Runtime : start_r_process(script_path, on_finish)
+  Runtime -> R : enviar script R
+  R --> Runtime : logs, tabelas e graficos temporarios
+  Runtime --> Exec : finalizacao da execucao
+  Exec -> Preview : gerar_preview_png(nodes)
+  Preview -> Cache : reusar_cache_execucao() / salvar_cache_execucao()
+  Preview --> Window : atualizar fluxo de dados\nplot -> aba Graficos\ntable -> aba Tabelas\nstats -> Logs
+  Runtime -> Results : explicacao estatistica(logs)
+end
+@enduml

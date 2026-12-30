@@ -1,0 +1,2094 @@
+{
+  "package": "methods",
+  "package_version": "4.5.1",
+  "generated_at": "2026-03-23T12:35:56.838669",
+  "functions": [
+    {
+      "name": "addNextMethod",
+      "args": [
+        "method",
+        "f",
+        "mlist",
+        "optional",
+        "envir"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "allNames",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "Arith",
+      "args": [
+        "e1",
+        "e2"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "as",
+      "args": [
+        "object",
+        "Class",
+        "strict",
+        "ext"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "asMethodDefinition",
+      "args": [
+        "def",
+        "signature",
+        "sealed",
+        "fdef"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "assignClassDef",
+      "args": [
+        "Class",
+        "def",
+        "where",
+        "force",
+        "doSubclasses"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "assignMethodsMetaData",
+      "args": [
+        "f",
+        "value",
+        "fdef",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "balanceMethodsList",
+      "args": [
+        "mlist",
+        "args",
+        "check"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cacheGenericsMetaData",
+      "args": [
+        "f",
+        "fdef",
+        "attach",
+        "where",
+        "package",
+        "methods"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cacheMetaData",
+      "args": [
+        "where",
+        "attach",
+        "searchWhere",
+        "doCheck"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cacheMethod",
+      "args": [
+        "f",
+        "sig",
+        "def",
+        "args",
+        "fdef",
+        "inherited"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "callGeneric",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "callNextMethod",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "canCoerce",
+      "args": [
+        "object",
+        "Class"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cbind2",
+      "args": [
+        "x",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "checkAtAssignment",
+      "args": [
+        "cl",
+        "name",
+        "valueClass"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "checkSlotAssignment",
+      "args": [
+        "obj",
+        "name",
+        "value"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "classesToAM",
+      "args": [
+        "classes",
+        "includeSubclasses",
+        "abbreviate"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "classLabel",
+      "args": [
+        "Class"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "classMetaName",
+      "args": [
+        "name"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "className",
+      "args": [
+        "class",
+        "package"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coerce",
+      "args": [
+        "from",
+        "to",
+        "strict"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "Compare",
+      "args": [
+        "e1",
+        "e2"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "completeClassDefinition",
+      "args": [
+        "Class",
+        "ClassDef",
+        "where",
+        "doExtends"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "completeExtends",
+      "args": [
+        "ClassDef",
+        "class2",
+        "extensionDef",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "completeSubclasses",
+      "args": [
+        "classDef",
+        "class2",
+        "extensionDef",
+        "where",
+        "classDef2"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "Complex",
+      "args": [
+        "z"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "conformMethod",
+      "args": [
+        "signature",
+        "mnames",
+        "fnames",
+        "f",
+        "fdef",
+        "method"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "defaultDumpName",
+      "args": [
+        "generic",
+        "signature"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "defaultPrototype",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "doPrimitiveMethod",
+      "args": [
+        "name",
+        "def",
+        "call",
+        "ev"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dumpMethod",
+      "args": [
+        "f",
+        "signature",
+        "file",
+        "where",
+        "def"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dumpMethods",
+      "args": [
+        "f",
+        "file",
+        "signature",
+        "methods",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "el",
+      "args": [
+        "object",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "elNamed",
+      "args": [
+        "x",
+        "name",
+        "mustFind"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "empty.dump",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "emptyMethodsList",
+      "args": [
+        "mlist",
+        "thisClass",
+        "sublist"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "evalOnLoad",
+      "args": [
+        "expr",
+        "where",
+        "aname"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "evalqOnLoad",
+      "args": [
+        "expr",
+        "where",
+        "aname"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "evalSource",
+      "args": [
+        "source",
+        "package",
+        "lock",
+        "cache"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "existsFunction",
+      "args": [
+        "f",
+        "generic",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "existsMethod",
+      "args": [
+        "f",
+        "signature",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "extends",
+      "args": [
+        "class1",
+        "class2",
+        "maybe",
+        "fullInfo"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "externalRefMethod",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "finalDefaultMethod",
+      "args": [
+        "method"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "findClass",
+      "args": [
+        "Class",
+        "where",
+        "unique"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "findFunction",
+      "args": [
+        "f",
+        "generic",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "findMethod",
+      "args": [
+        "f",
+        "signature",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "findMethods",
+      "args": [
+        "f",
+        "where",
+        "classes",
+        "inherited",
+        "package"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "findMethodSignatures",
+      "args": [
+        "target",
+        "methods"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "findUnique",
+      "args": [
+        "what",
+        "message",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "fixPre1.8",
+      "args": [
+        "names",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "formalArgs",
+      "args": [
+        "def"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "functionBody",
+      "args": [
+        "fun"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "generic.skeleton",
+      "args": [
+        "name",
+        "fdef",
+        "fdefault"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getAllSuperClasses",
+      "args": [
+        "ClassDef",
+        "simpleOnly"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getClass",
+      "args": [
+        "Class",
+        ".Force",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getClassDef",
+      "args": [
+        "Class",
+        "where",
+        "package",
+        "inherits"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getClasses",
+      "args": [
+        "where",
+        "inherits"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getDataPart",
+      "args": [
+        "object",
+        "NULL.for.none"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getFunction",
+      "args": [
+        "name",
+        "generic",
+        "mustFind",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getGeneric",
+      "args": [
+        "f",
+        "mustFind",
+        "where",
+        "package"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getGenerics",
+      "args": [
+        "where",
+        "searchForm"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getGroup",
+      "args": [
+        "fdef",
+        "recursive",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Transformacoes"
+    },
+    {
+      "name": "getGroupMembers",
+      "args": [
+        "group",
+        "recursive",
+        "character"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Transformacoes"
+    },
+    {
+      "name": "getLoadActions",
+      "args": [
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "getMethod",
+      "args": [
+        "f",
+        "signature",
+        "where",
+        "optional",
+        "mlist",
+        "fdef"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getMethods",
+      "args": [
+        "f",
+        "where",
+        "table"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getMethodsForDispatch",
+      "args": [
+        "fdef",
+        "inherited"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getMethodsMetaData",
+      "args": [
+        "f",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getPackageName",
+      "args": [
+        "where",
+        "create"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getRefClass",
+      "args": [
+        "Class",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getSlots",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getValidity",
+      "args": [
+        "ClassDef"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "hasArg",
+      "args": [
+        "name"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "hasLoadAction",
+      "args": [
+        "aname",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "hasMethod",
+      "args": [
+        "f",
+        "signature",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "hasMethods",
+      "args": [
+        "f",
+        "where",
+        "package"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "implicitGeneric",
+      "args": [
+        "name",
+        "where",
+        "generic"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "inheritedSlotNames",
+      "args": [
+        "Class",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "initFieldArgs",
+      "args": [
+        ".Object",
+        "classDef",
+        "selfEnv"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "initialize",
+      "args": [
+        ".Object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "initRefFields",
+      "args": [
+        ".Object",
+        "classDef",
+        "selfEnv",
+        "args"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "insertClassMethods",
+      "args": [
+        "methods",
+        "Class",
+        "value",
+        "fieldNames",
+        "returnAll"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "insertMethod",
+      "args": [
+        "mlist",
+        "signature",
+        "args",
+        "def",
+        "cacheOnly"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "insertSource",
+      "args": [
+        "source",
+        "package",
+        "functions",
+        "methods",
+        "force"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is",
+      "args": [
+        "object",
+        "class2"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "isClass",
+      "args": [
+        "Class",
+        "formal",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "isClassDef",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "isClassUnion",
+      "args": [
+        "Class"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "isGeneric",
+      "args": [
+        "f",
+        "where",
+        "fdef",
+        "getName"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "isGrammarSymbol",
+      "args": [
+        "symbol"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "isGroup",
+      "args": [
+        "f",
+        "where",
+        "fdef"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Transformacoes"
+    },
+    {
+      "name": "isRematched",
+      "args": [
+        "definition"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "isSealedClass",
+      "args": [
+        "Class",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "isSealedMethod",
+      "args": [
+        "f",
+        "signature",
+        "fdef",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "isVirtualClass",
+      "args": [
+        "Class",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "isXS3Class",
+      "args": [
+        "classDef"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "kronecker",
+      "args": [
+        "X",
+        "Y",
+        "FUN",
+        "make.dimnames"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "languageEl",
+      "args": [
+        "object",
+        "which"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "listFromMethods",
+      "args": [
+        "generic",
+        "where",
+        "table"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "loadMethod",
+      "args": [
+        "method",
+        "fname",
+        "envir"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "Logic",
+      "args": [
+        "e1",
+        "e2"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "makeClassRepresentation",
+      "args": [
+        "name",
+        "slots",
+        "superClasses",
+        "prototype",
+        "package",
+        "validity",
+        "access",
+        "version",
+        "sealed",
+        "virtual",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "makeExtends",
+      "args": [
+        "Class",
+        "coerce",
+        "test",
+        "replace",
+        "by",
+        "package",
+        "slots",
+        "classDef1",
+        "classDef2"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "makeGeneric",
+      "args": [
+        "f",
+        "fdef",
+        "fdefault",
+        "group",
+        "valueClass",
+        "package",
+        "signature",
+        "genericFunction",
+        "simpleInheritanceOnly"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "makeMethodsList",
+      "args": [
+        "object",
+        "level"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "makePrototypeFromClassDef",
+      "args": [
+        "slots",
+        "ClassDef",
+        "extends",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "makeStandardGeneric",
+      "args": [
+        "f",
+        "fdef"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "matchSignature",
+      "args": [
+        "signature",
+        "fun",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "Math",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "Math2",
+      "args": [
+        "x",
+        "digits"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "matrixOps",
+      "args": [
+        "x",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "mergeMethods",
+      "args": [
+        "m1",
+        "m2",
+        "genericLabel"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Transformacoes"
+    },
+    {
+      "name": "metaNameUndo",
+      "args": [
+        "strings",
+        "prefix",
+        "searchForm"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "method.skeleton",
+      "args": [
+        "generic",
+        "signature",
+        "file",
+        "external",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "MethodAddCoerce",
+      "args": [
+        "method",
+        "argName",
+        "thisClass",
+        "methodClass"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "methodSignatureMatrix",
+      "args": [
+        "object",
+        "sigSlots"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "MethodsList",
+      "args": [
+        ".ArgName"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "MethodsListSelect",
+      "args": [
+        "f",
+        "env",
+        "mlist",
+        "fEnv",
+        "finalDefault",
+        "evalArgs",
+        "useInherited",
+        "fdef",
+        "resetAllowed"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Transformacoes"
+    },
+    {
+      "name": "methodsPackageMetaName",
+      "args": [
+        "prefix",
+        "name",
+        "package"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "missingArg",
+      "args": [
+        "symbol",
+        "envir",
+        "eval"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "multipleClasses",
+      "args": [
+        "details"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "new",
+      "args": [
+        "Class"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "newBasic",
+      "args": [
+        "Class"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "newClassRepresentation",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "newEmptyObject",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "Ops",
+      "args": [
+        "e1",
+        "e2"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "packageSlot",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "possibleExtends",
+      "args": [
+        "class1",
+        "class2",
+        "ClassDef1",
+        "ClassDef2"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "prohibitGeneric",
+      "args": [
+        "name",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "promptClass",
+      "args": [
+        "clName",
+        "filename",
+        "type",
+        "keywords",
+        "where",
+        "generatorName"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "promptMethods",
+      "args": [
+        "f",
+        "filename",
+        "methods"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "prototype",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "Quote",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rbind2",
+      "args": [
+        "x",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "reconcilePropertiesAndPrototype",
+      "args": [
+        "name",
+        "properties",
+        "prototype",
+        "superClasses",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "registerImplicitGenerics",
+      "args": [
+        "what",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rematchDefinition",
+      "args": [
+        "definition",
+        "generic",
+        "mnames",
+        "fnames",
+        "signature"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "removeClass",
+      "args": [
+        "Class",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "removeGeneric",
+      "args": [
+        "f",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "removeMethod",
+      "args": [
+        "f",
+        "signature",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "removeMethods",
+      "args": [
+        "f",
+        "where",
+        "all"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "representation",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "requireMethods",
+      "args": [
+        "functions",
+        "signature",
+        "message",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "resetClass",
+      "args": [
+        "Class",
+        "classDef",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "resetGeneric",
+      "args": [
+        "f",
+        "fdef",
+        "mlist",
+        "where",
+        "deflt"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "S3Class",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "S3Part",
+      "args": [
+        "object",
+        "strictS3",
+        "S3Class"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "sealClass",
+      "args": [
+        "Class",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "selectMethod",
+      "args": [
+        "f",
+        "signature",
+        "optional",
+        "useInherited",
+        "mlist",
+        "fdef",
+        "verbose",
+        "doCache"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Transformacoes"
+    },
+    {
+      "name": "selectSuperClasses",
+      "args": [
+        "Class",
+        "dropVirtual",
+        "namesOnly",
+        "directOnly",
+        "simpleOnly",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Transformacoes"
+    },
+    {
+      "name": "setAs",
+      "args": [
+        "from",
+        "to",
+        "def",
+        "replace",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setClass",
+      "args": [
+        "Class",
+        "representation",
+        "prototype",
+        "contains",
+        "validity",
+        "access",
+        "where",
+        "version",
+        "sealed",
+        "package",
+        "S3methods",
+        "slots"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setClassUnion",
+      "args": [
+        "name",
+        "members",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setDataPart",
+      "args": [
+        "object",
+        "value",
+        "check"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setGeneric",
+      "args": [
+        "name",
+        "def",
+        "group",
+        "valueClass",
+        "where",
+        "package",
+        "signature",
+        "useAsDefault",
+        "genericFunction",
+        "simpleInheritanceOnly"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setGenericImplicit",
+      "args": [
+        "name",
+        "where",
+        "restore"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setGroupGeneric",
+      "args": [
+        "name",
+        "def",
+        "group",
+        "valueClass",
+        "knownMembers",
+        "package",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Transformacoes"
+    },
+    {
+      "name": "setIs",
+      "args": [
+        "class1",
+        "class2",
+        "test",
+        "coerce",
+        "replace",
+        "by",
+        "where",
+        "classDef",
+        "extensionObject",
+        "doComplete"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setLoadAction",
+      "args": [
+        "action",
+        "aname",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "setLoadActions",
+      "args": [
+        ".where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "setMethod",
+      "args": [
+        "f",
+        "signature",
+        "definition",
+        "where",
+        "valueClass",
+        "sealed"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setOldClass",
+      "args": [
+        "Classes",
+        "prototype",
+        "where",
+        "test",
+        "S4Class"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setPackageName",
+      "args": [
+        "pkg",
+        "env"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setPrimitiveMethods",
+      "args": [
+        "f",
+        "fdef",
+        "code",
+        "generic",
+        "mlist"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setRefClass",
+      "args": [
+        "Class",
+        "fields",
+        "contains",
+        "methods",
+        "where",
+        "inheritPackage"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setReplaceMethod",
+      "args": [
+        "f",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setValidity",
+      "args": [
+        "Class",
+        "method",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "show",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "showClass",
+      "args": [
+        "Class",
+        "complete",
+        "propertiesAreCalled"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "showDefault",
+      "args": [
+        "object",
+        "oldMethods"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "showExtends",
+      "args": [
+        "ext",
+        "printTo"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "showMethods",
+      "args": [
+        "f",
+        "where",
+        "classes",
+        "includeDefs",
+        "inherited",
+        "showEmpty",
+        "printTo",
+        "fdef"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "signature",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "SignatureMethod",
+      "args": [
+        "names",
+        "signature",
+        "definition"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "sigToEnv",
+      "args": [
+        "signature",
+        "generic"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "slot",
+      "args": [
+        "object",
+        "name"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "slotNames",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "slotsFromS3",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "substituteDirect",
+      "args": [
+        "object",
+        "frame",
+        "cleanFunction"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "substituteFunctionArgs",
+      "args": [
+        "def",
+        "newArgs",
+        "args",
+        "silent",
+        "functionName"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "Summary",
+      "args": [
+        "x",
+        "na.rm"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "superClassDepth",
+      "args": [
+        "ClassDef",
+        "soFar",
+        "simpleOnly"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "testInheritedMethods",
+      "args": [
+        "f",
+        "signatures",
+        "test",
+        "virtual",
+        "groupMethods",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "testVirtual",
+      "args": [
+        "properties",
+        "extends",
+        "prototype",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "tryNew",
+      "args": [
+        "Class",
+        "where"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "unRematchDefinition",
+      "args": [
+        "definition"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "validObject",
+      "args": [
+        "object",
+        "test",
+        "complete"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "validSlotNames",
+      "args": [
+        "names"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    }
+  ]
+}

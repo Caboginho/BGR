@@ -1,0 +1,12 @@
+PySide6>=6.6
+NodeGraphQt>=0.6
+networkx>=3.3
+pandas>=2.2
+numpy>=1.26
+Pillow>=10.0
+requests>=2.32
+psutil>=5.9
+openpyxl>=3.1
+# Opcional: backend alternativo de execucao R dentro do Python.
+# Em Windows, instale manualmente se desejar usar backend rpy2.
+rpy2>=3.5; platform_system != "Windows"

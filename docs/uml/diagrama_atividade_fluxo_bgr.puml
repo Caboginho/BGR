@@ -1,0 +1,31 @@
+@startuml
+start
+:Selecionar ou criar pipeline;
+:Adicionar bloco de entrada;
+
+if (Fonte configurada?) then (sim)
+  :Adicionar transformacoes opcionais;
+  :Adicionar bloco estatistico e/ou grafico;
+  :Conectar portas compativeis;
+  :Validar DAG e parametros;
+
+  if (Pipeline valido?) then (sim)
+    :Gerar script R;
+    :Resolver dependencias do runtime R;
+    :Executar pipeline;
+    :Gerar previews de plot, tabela e stats;
+    :Exibir logs e artefatos;
+
+    if (Usuario deseja exportar?) then (sim)
+      :Exportar script, RMarkdown,\nZIP, PNG, PDF ou CSV;
+    else (nao)
+    endif
+  else (nao)
+    :Apresentar mensagens de erro e ajuda;
+  endif
+else (nao)
+  :Solicitar configuracao da fonte;
+endif
+
+stop
+@enduml

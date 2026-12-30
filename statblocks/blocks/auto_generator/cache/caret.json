@@ -1,0 +1,1730 @@
+{
+  "package": "caret",
+  "package_version": "7.0.1",
+  "generated_at": "2026-03-23T12:35:07.687012",
+  "functions": [
+    {
+      "name": "anovaScores",
+      "args": [
+        "x",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "avNNet",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "bag",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "bagControl",
+      "args": [
+        "fit",
+        "predict",
+        "aggregate",
+        "downSample",
+        "oob",
+        "allowParallel"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "bagEarth",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "bagEarthStats",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "bagFDA",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "best",
+      "args": [
+        "x",
+        "metric",
+        "maximize"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "BoxCoxTrans",
+      "args": [
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "calibration",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "caretTheme",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cforestStats",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "checkConditionalX",
+      "args": [
+        "x",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "checkInstall",
+      "args": [
+        "pkg"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "checkResamples",
+      "args": [
+        "index",
+        "x",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "class2ind",
+      "args": [
+        "x",
+        "drop2nd"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "classDist",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "cluster",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "compare_models",
+      "args": [
+        "a",
+        "b",
+        "metric"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "confusionMatrix",
+      "args": [
+        "data"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "confusionMatrix.train",
+      "args": [
+        "data",
+        "norm",
+        "dnn"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "contr.dummy",
+      "args": [
+        "n"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "contr.ltfr",
+      "args": [
+        "n",
+        "contrasts",
+        "sparse"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "createDataPartition",
+      "args": [
+        "y",
+        "times",
+        "p",
+        "list",
+        "groups"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "createFolds",
+      "args": [
+        "y",
+        "k",
+        "list",
+        "returnTrain"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "createModel",
+      "args": [
+        "x",
+        "y",
+        "wts",
+        "method",
+        "tuneValue",
+        "obsLevels",
+        "pp",
+        "last",
+        "sampling",
+        "classProbs"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "createMultiFolds",
+      "args": [
+        "y",
+        "k",
+        "times"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "createResample",
+      "args": [
+        "y",
+        "times",
+        "list"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "createTimeSlices",
+      "args": [
+        "y",
+        "initialWindow",
+        "horizon",
+        "fixedWindow",
+        "skip"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "defaultSummary",
+      "args": [
+        "data",
+        "lev",
+        "model"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dotPlot",
+      "args": [
+        "x",
+        "top"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "downSample",
+      "args": [
+        "x",
+        "y",
+        "list",
+        "yname"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dummyVars",
+      "args": [
+        "formula"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "expandParameters",
+      "args": [
+        "fixed",
+        "seq"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "expoTrans",
+      "args": [
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "extractPrediction",
+      "args": [
+        "models",
+        "testX",
+        "testY",
+        "unkX",
+        "unkOnly",
+        "verbose"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "extractProb",
+      "args": [
+        "models",
+        "testX",
+        "testY",
+        "unkX",
+        "unkOnly",
+        "verbose"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "F_meas",
+      "args": [
+        "data"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "featurePlot",
+      "args": [
+        "x",
+        "y",
+        "plot",
+        "labels"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "filterVarImp",
+      "args": [
+        "x",
+        "y",
+        "nonpara"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Transformacoes"
+    },
+    {
+      "name": "findCorrelation",
+      "args": [
+        "x",
+        "cutoff",
+        "verbose",
+        "names",
+        "exact"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "findLinearCombos",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "flatTable",
+      "args": [
+        "pred",
+        "obs"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "gafs",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "gafs.default",
+      "args": [
+        "x",
+        "y",
+        "iters",
+        "popSize",
+        "pcrossover",
+        "pmutation",
+        "elite",
+        "suggestions",
+        "differences",
+        "gafsControl"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "gafs_initial",
+      "args": [
+        "vars",
+        "popSize"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "gafs_lrSelection",
+      "args": [
+        "population",
+        "fitness",
+        "r",
+        "q"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Transformacoes"
+    },
+    {
+      "name": "gafs_raMutation",
+      "args": [
+        "population",
+        "parent"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "gafs_rwSelection",
+      "args": [
+        "population",
+        "fitness"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Transformacoes"
+    },
+    {
+      "name": "gafs_spCrossover",
+      "args": [
+        "population",
+        "fitness",
+        "parents"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "gafs_tourSelection",
+      "args": [
+        "population",
+        "fitness",
+        "k"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Transformacoes"
+    },
+    {
+      "name": "gafs_uCrossover",
+      "args": [
+        "population",
+        "parents"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "gafsControl",
+      "args": [
+        "functions",
+        "method",
+        "metric",
+        "maximize",
+        "number",
+        "repeats",
+        "verbose",
+        "returnResamp",
+        "p",
+        "index",
+        "indexOut",
+        "seeds",
+        "holdout",
+        "genParallel",
+        "allowParallel"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "gamFormula",
+      "args": [
+        "data",
+        "smoother",
+        "cut",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "gamScores",
+      "args": [
+        "x",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "getModelInfo",
+      "args": [
+        "model",
+        "regex"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getSamplingInfo",
+      "args": [
+        "method",
+        "regex"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getTrainPerf",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "ggplot.gafs",
+      "args": [
+        "data",
+        "mapping",
+        "environment"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "ggplot.safs",
+      "args": [
+        "data",
+        "mapping",
+        "environment"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "groupKFold",
+      "args": [
+        "group",
+        "k"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Transformacoes"
+    },
+    {
+      "name": "hasTerms",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "icr",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "index2vec",
+      "args": [
+        "x",
+        "vars",
+        "sign"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "ipredStats",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "knn3",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "knn3Train",
+      "args": [
+        "train",
+        "test",
+        "cl",
+        "k",
+        "l",
+        "prob",
+        "use.all"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "knnreg",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "knnregTrain",
+      "args": [
+        "train",
+        "test",
+        "y",
+        "k",
+        "use.all"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "learning_curve_dat",
+      "args": [
+        "dat",
+        "outcome",
+        "proportion",
+        "test_prop",
+        "verbose"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "lift",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "LPH07_1",
+      "args": [
+        "n",
+        "noiseVars",
+        "corrVars",
+        "corrType",
+        "corrValue",
+        "factors",
+        "class"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "LPH07_2",
+      "args": [
+        "n",
+        "noiseVars",
+        "corrVars",
+        "corrType",
+        "corrValue"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "MAE",
+      "args": [
+        "pred",
+        "obs",
+        "na.rm"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "maxDissim",
+      "args": [
+        "a",
+        "b",
+        "n",
+        "obj",
+        "useNames",
+        "randomFrac",
+        "verbose"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "MeanSD",
+      "args": [
+        "x",
+        "exclude"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "minDiss",
+      "args": [
+        "u"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "mnLogLoss",
+      "args": [
+        "data",
+        "lev",
+        "model"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "modelCor",
+      "args": [
+        "x",
+        "metric"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "modelLookup",
+      "args": [
+        "model"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "multiClassSummary",
+      "args": [
+        "data",
+        "lev",
+        "model"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "nearZeroVar",
+      "args": [
+        "x",
+        "freqCut",
+        "uniqueCut",
+        "saveMetrics",
+        "names",
+        "foreach",
+        "allowParallel"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "negPredValue",
+      "args": [
+        "data"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "nullModel",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "nzv",
+      "args": [
+        "x",
+        "freqCut",
+        "uniqueCut",
+        "saveMetrics",
+        "names"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "oneSE",
+      "args": [
+        "x",
+        "metric",
+        "num",
+        "maximize"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "outcome_conversion",
+      "args": [
+        "x",
+        "lv"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "panel.calibration",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "panel.lift",
+      "args": [
+        "x",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "panel.lift2",
+      "args": [
+        "x",
+        "y",
+        "pct",
+        "values"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "panel.needle",
+      "args": [
+        "x",
+        "y",
+        "horizontal",
+        "pch",
+        "col",
+        "lty",
+        "lwd",
+        "col.line",
+        "levels.fos",
+        "groups"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "pcaNNet",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "pickSizeBest",
+      "args": [
+        "x",
+        "metric",
+        "maximize"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "pickSizeTolerance",
+      "args": [
+        "x",
+        "metric",
+        "tol",
+        "maximize"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "pickVars",
+      "args": [
+        "y",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "plot.gafs",
+      "args": [
+        "x",
+        "metric",
+        "estimate",
+        "output"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "plot.rfe",
+      "args": [
+        "x",
+        "metric"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "plot.safs",
+      "args": [
+        "x",
+        "metric",
+        "estimate",
+        "output"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "plot.train",
+      "args": [
+        "x",
+        "plotType",
+        "metric",
+        "digits",
+        "xTrans",
+        "nameInStrip"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "plotClassProbs",
+      "args": [
+        "object",
+        "plotType",
+        "useObjects"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "plotObsVsPred",
+      "args": [
+        "object",
+        "equalRanges"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "plsda",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "posPredValue",
+      "args": [
+        "data"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "postResample",
+      "args": [
+        "pred",
+        "obs"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "precision",
+      "args": [
+        "data"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "predict.bagEarth",
+      "args": [
+        "object",
+        "newdata",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "predict.gafs",
+      "args": [
+        "object",
+        "newdata"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "predict.train",
+      "args": [
+        "object",
+        "newdata",
+        "type",
+        "na.action"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "predictionFunction",
+      "args": [
+        "method",
+        "modelFit",
+        "newdata",
+        "preProc",
+        "param"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "predictors",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "preProcess",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "print.train",
+      "args": [
+        "x",
+        "printCall",
+        "details",
+        "selectCol",
+        "showSD"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "probFunction",
+      "args": [
+        "method",
+        "modelFit",
+        "newdata",
+        "preProc",
+        "param"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "progress",
+      "args": [
+        "x",
+        "names",
+        "iter",
+        "start"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "prSummary",
+      "args": [
+        "data",
+        "lev",
+        "model"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "R2",
+      "args": [
+        "pred",
+        "obs",
+        "formula",
+        "na.rm"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "recall",
+      "args": [
+        "data"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "resampleHist",
+      "args": [
+        "object",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "resamples",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "resampleSummary",
+      "args": [
+        "obs",
+        "resampled",
+        "index",
+        "keepData"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "resampleWrapper",
+      "args": [
+        "x",
+        "ind"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rfe",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rfeControl",
+      "args": [
+        "functions",
+        "rerank",
+        "method",
+        "saveDetails",
+        "number",
+        "repeats",
+        "verbose",
+        "returnResamp",
+        "p",
+        "index",
+        "indexOut",
+        "timingSamps",
+        "seeds",
+        "allowParallel"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rfeIter",
+      "args": [
+        "x",
+        "y",
+        "testX",
+        "testY",
+        "sizes",
+        "rfeControl",
+        "label",
+        "seeds"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rfStats",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "RMSE",
+      "args": [
+        "pred",
+        "obs",
+        "na.rm"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "safs",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "safs_initial",
+      "args": [
+        "vars",
+        "prob"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "safs_perturb",
+      "args": [
+        "x",
+        "vars",
+        "number"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "safs_prob",
+      "args": [
+        "old",
+        "new",
+        "iteration"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "safsControl",
+      "args": [
+        "functions",
+        "method",
+        "metric",
+        "maximize",
+        "number",
+        "repeats",
+        "verbose",
+        "returnResamp",
+        "p",
+        "index",
+        "indexOut",
+        "seeds",
+        "holdout",
+        "improve",
+        "allowParallel"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "sbf",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "sbfControl",
+      "args": [
+        "functions",
+        "method",
+        "saveDetails",
+        "number",
+        "repeats",
+        "verbose",
+        "returnResamp",
+        "p",
+        "index",
+        "indexOut",
+        "timingSamps",
+        "seeds",
+        "allowParallel",
+        "multivariate"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "sbfIter",
+      "args": [
+        "x",
+        "y",
+        "testX",
+        "testY",
+        "testPerf",
+        "sbfControl"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "sensitivity",
+      "args": [
+        "data"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "SLC14_1",
+      "args": [
+        "n",
+        "noiseVars",
+        "corrVars",
+        "corrType",
+        "corrValue"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "SLC14_2",
+      "args": [
+        "n",
+        "noiseVars",
+        "corrVars",
+        "corrType",
+        "corrValue"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "sortImp",
+      "args": [
+        "object",
+        "top"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "spatialSign",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "specificity",
+      "args": [
+        "data"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "splsda",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "sumDiss",
+      "args": [
+        "u"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "summary.bagEarth",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "thresholder",
+      "args": [
+        "x",
+        "threshold",
+        "final",
+        "statistics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "tolerance",
+      "args": [
+        "x",
+        "metric",
+        "tol",
+        "maximize"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "train",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "trainControl",
+      "args": [
+        "method",
+        "number",
+        "repeats",
+        "p",
+        "search",
+        "initialWindow",
+        "horizon",
+        "fixedWindow",
+        "skip",
+        "verboseIter",
+        "returnData",
+        "returnResamp",
+        "savePredictions",
+        "classProbs",
+        "summaryFunction",
+        "selectionFunction",
+        "preProcOptions",
+        "sampling",
+        "index",
+        "indexOut",
+        "indexFinal",
+        "timingSamps",
+        "predictionBounds",
+        "seeds",
+        "adaptive",
+        "trim",
+        "allowParallel"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "twoClassSim",
+      "args": [
+        "n",
+        "intercept",
+        "linearVars",
+        "noiseVars",
+        "corrVars",
+        "corrType",
+        "corrValue",
+        "mislabel",
+        "ordinal"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "twoClassSummary",
+      "args": [
+        "data",
+        "lev",
+        "model"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "upSample",
+      "args": [
+        "x",
+        "y",
+        "list",
+        "yname"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "var_seq",
+      "args": [
+        "p",
+        "classification",
+        "len"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "varImp",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "well_numbered",
+      "args": [
+        "prefix",
+        "items"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    }
+  ]
+}

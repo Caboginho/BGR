@@ -1,0 +1,903 @@
+{
+  "package": "MASS",
+  "package_version": "7.3.65",
+  "generated_at": "2026-03-23T12:35:49.243399",
+  "functions": [
+    {
+      "name": "addterm",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "area",
+      "args": [
+        "f",
+        "a",
+        "b",
+        "fa",
+        "fb",
+        "limit",
+        "eps"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "as.fractions",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "bandwidth.nrd",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "bcv",
+      "args": [
+        "x",
+        "nb",
+        "lower",
+        "upper"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "boxcox",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "con2tr",
+      "args": [
+        "obj"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "contr.sdif",
+      "args": [
+        "n",
+        "contrasts",
+        "sparse"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "corresp",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "cov.mcd",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cov.mve",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cov.rob",
+      "args": [
+        "x",
+        "cor",
+        "quantile.used",
+        "method",
+        "nsamp",
+        "seed"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cov.trob",
+      "args": [
+        "x",
+        "wt",
+        "cor",
+        "center",
+        "nu",
+        "maxit",
+        "tol"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "denumerate",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dose.p",
+      "args": [
+        "obj",
+        "cf",
+        "p"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dropterm",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "enlist",
+      "args": [
+        "vec"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "eqscplot",
+      "args": [
+        "x",
+        "y",
+        "ratio",
+        "tol",
+        "uin"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "fbeta",
+      "args": [
+        "x",
+        "alpha",
+        "beta"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "fitdistr",
+      "args": [
+        "x",
+        "densfun",
+        "start"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "fractions",
+      "args": [
+        "x",
+        "cycles",
+        "max.denominator"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "frequency.polygon",
+      "args": [
+        "x",
+        "nclass",
+        "xlab",
+        "ylab"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "gamma.dispersion",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "gamma.shape",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "ginv",
+      "args": [
+        "X",
+        "tol"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "glm.convert",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "glm.nb",
+      "args": [
+        "formula",
+        "data",
+        "weights",
+        "subset",
+        "na.action",
+        "start",
+        "etastart",
+        "mustart",
+        "control",
+        "method",
+        "model",
+        "x",
+        "y",
+        "contrasts",
+        "init.theta",
+        "link"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "glmmPQL",
+      "args": [
+        "fixed",
+        "random",
+        "family",
+        "data",
+        "correlation",
+        "weights",
+        "control",
+        "niter",
+        "verbose"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "hist.FD",
+      "args": [
+        "x",
+        "prob",
+        "xlab"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "hist.scott",
+      "args": [
+        "x",
+        "prob",
+        "xlab"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "huber",
+      "args": [
+        "y",
+        "k",
+        "tol"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "hubers",
+      "args": [
+        "y",
+        "k",
+        "mu",
+        "s",
+        "initmu",
+        "tol"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is.fractions",
+      "args": [
+        "f"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "isoMDS",
+      "args": [
+        "d",
+        "y",
+        "k",
+        "maxit",
+        "trace",
+        "tol",
+        "p"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "kde2d",
+      "args": [
+        "x",
+        "y",
+        "h",
+        "n",
+        "lims"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "lda",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "ldahist",
+      "args": [
+        "data",
+        "g",
+        "nbins",
+        "h",
+        "x0",
+        "breaks",
+        "xlim",
+        "ymax",
+        "width",
+        "type",
+        "sep",
+        "col",
+        "xlab",
+        "bty"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "lm.gls",
+      "args": [
+        "formula",
+        "data",
+        "W",
+        "subset",
+        "na.action",
+        "inverse",
+        "method",
+        "model",
+        "x",
+        "y",
+        "contrasts"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "lm.ridge",
+      "args": [
+        "formula",
+        "data",
+        "subset",
+        "na.action",
+        "lambda",
+        "model",
+        "x",
+        "y",
+        "contrasts"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "lmsreg",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "loglm",
+      "args": [
+        "formula",
+        "data",
+        "subset",
+        "na.action"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "loglm1",
+      "args": [
+        "formula",
+        "data"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "logtrans",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "lqs",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "lqs.formula",
+      "args": [
+        "formula",
+        "data",
+        "method",
+        "subset",
+        "na.action",
+        "model",
+        "x.ret",
+        "y.ret",
+        "contrasts"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "ltsreg",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "mca",
+      "args": [
+        "df",
+        "nf",
+        "abbrev"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "mvrnorm",
+      "args": [
+        "n",
+        "mu",
+        "Sigma",
+        "tol",
+        "empirical",
+        "EISPACK"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "nclass.freq",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "neg.bin",
+      "args": [
+        "theta"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "negative.binomial",
+      "args": [
+        "theta",
+        "link"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "negexp.SSival",
+      "args": [
+        "mCall",
+        "data",
+        "LHS"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "Null",
+      "args": [
+        "M"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "parcoord",
+      "args": [
+        "x",
+        "col",
+        "lty",
+        "var.label"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "polr",
+      "args": [
+        "formula",
+        "data",
+        "weights",
+        "start",
+        "subset",
+        "na.action",
+        "contrasts",
+        "Hess",
+        "model",
+        "method"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "psi.bisquare",
+      "args": [
+        "u",
+        "c",
+        "deriv"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "psi.hampel",
+      "args": [
+        "u",
+        "a",
+        "b",
+        "c",
+        "deriv"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "psi.huber",
+      "args": [
+        "u",
+        "k",
+        "deriv"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "qda",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rational",
+      "args": [
+        "x",
+        "cycles",
+        "max.denominator"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "renumerate",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rlm",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "rms.curv",
+      "args": [
+        "obj"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rnegbin",
+      "args": [
+        "n",
+        "mu",
+        "theta"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "sammon",
+      "args": [
+        "d",
+        "y",
+        "k",
+        "niter",
+        "trace",
+        "magic",
+        "tol"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "select",
+      "args": [
+        "obj"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Transformacoes"
+    },
+    {
+      "name": "Shepard",
+      "args": [
+        "d",
+        "x",
+        "p"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stdres",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stepAIC",
+      "args": [
+        "object",
+        "scope",
+        "scale",
+        "direction",
+        "trace",
+        "keep",
+        "steps",
+        "use.start",
+        "k"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "studres",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theta.md",
+      "args": [
+        "y",
+        "mu",
+        "dfr",
+        "weights",
+        "limit",
+        "eps"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theta.ml",
+      "args": [
+        "y",
+        "mu",
+        "n",
+        "weights",
+        "limit",
+        "eps",
+        "trace"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theta.mm",
+      "args": [
+        "y",
+        "mu",
+        "dfr",
+        "weights",
+        "limit",
+        "eps"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "truehist",
+      "args": [
+        "data",
+        "nbins",
+        "h",
+        "x0",
+        "breaks",
+        "prob",
+        "xlim",
+        "ymax",
+        "col",
+        "xlab",
+        "bty"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "ucv",
+      "args": [
+        "x",
+        "nb",
+        "lower",
+        "upper"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "width.SJ",
+      "args": [
+        "x",
+        "nb",
+        "lower",
+        "upper",
+        "method"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "write.matrix",
+      "args": [
+        "x",
+        "file",
+        "sep",
+        "blocksize"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Exportacao"
+    }
+  ]
+}

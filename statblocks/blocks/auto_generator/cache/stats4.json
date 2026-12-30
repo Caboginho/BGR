@@ -1,0 +1,135 @@
+{
+  "package": "stats4",
+  "package_version": "4.5.1",
+  "generated_at": "2026-03-23T12:36:19.107959",
+  "functions": [
+    {
+      "name": "AIC",
+      "args": [
+        "object",
+        "k"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "BIC",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coef",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "confint",
+      "args": [
+        "object",
+        "parm",
+        "level"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "logLik",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "mle",
+      "args": [
+        "minuslogl",
+        "start",
+        "optim",
+        "method",
+        "fixed",
+        "nobs",
+        "lower",
+        "upper"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "nobs",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "plot",
+      "args": [
+        "x",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "profile",
+      "args": [
+        "fitted"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "show",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "summary",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "update",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "vcov",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    }
+  ]
+}

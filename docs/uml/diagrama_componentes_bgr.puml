@@ -1,0 +1,84 @@
+@startuml
+skinparam componentStyle rectangle
+
+package "Interface" {
+  [StatBlocksMainWindow]
+  [MenuBarManager]
+  [LayoutManager]
+  [Widgets]
+}
+
+package "Controllers" {
+  [BlockLibraryController]
+  [PropertiesController]
+  [ResultsController]
+  [HelpController]
+}
+
+package "Services" {
+  [ProjectService]
+  [PreviewService]
+  [PipelineExecutionService]
+  [PipelineValidationService]
+  [PipelineTopologyService]
+  [ExportService]
+  [PackageService]
+  [RRuntimeService]
+  [UserDataService]
+  [ExecutionArtifactService]
+  [NodeRegistryService]
+}
+
+package "Pipeline" {
+  [PipelineManager]
+  [RScriptBuilderService]
+}
+
+package "Blocks" {
+  [Data Blocks]
+  [Transform Blocks]
+  [Plot Blocks]
+  [Stats Blocks]
+  [Export Blocks]
+  [Auto Blocks]
+}
+
+database "dados_usuario/" as UserData
+folder "output/" as Output
+component "Runtime R" as RRuntime
+component "Pacotes R" as RPackages
+
+[StatBlocksMainWindow] --> [BlockLibraryController] : selecao de blocos
+[StatBlocksMainWindow] --> [PropertiesController] : parametros
+[StatBlocksMainWindow] --> [ResultsController] : ajuda e feedback
+[StatBlocksMainWindow] --> [ProjectService] : abrir/salvar sessao
+[StatBlocksMainWindow] --> [PreviewService] : sincronizar preview
+[StatBlocksMainWindow] --> [PipelineExecutionService] : executar pipeline
+[StatBlocksMainWindow] --> [ExportService] : exportar artefatos
+[StatBlocksMainWindow] --> [PackageService] : carregar pacotes
+
+[PipelineExecutionService] --> [PipelineValidationService] : validacao do DAG
+[PipelineExecutionService] --> [PipelineTopologyService] : ordem topologica
+[PipelineExecutionService] --> [PipelineManager] : script R
+[PipelineExecutionService] --> [RRuntimeService] : execucao
+[PipelineExecutionService] --> [PreviewService] : atualizar artefatos
+
+[PreviewService] --> [RScriptBuilderService] : scripts auxiliares
+[PreviewService] --> [ExecutionArtifactService] : cache
+[PreviewService] --> Output : plot/table/stats
+[ExecutionArtifactService] --> Output : cache de execucao
+
+[PipelineManager] --> [Data Blocks] : entrada de dados
+[PipelineManager] --> [Transform Blocks] : fluxo tabular
+[PipelineManager] --> [Plot Blocks] : saida grafica
+[PipelineManager] --> [Stats Blocks] : saida analitica
+[PipelineManager] --> [Export Blocks] : exportacao
+[PackageService] --> [Auto Blocks] : extensao
+
+[UserDataService] --> UserData : projetos e exportacoes
+[ProjectService] --> [UserDataService] : sessoes
+[ExportService] --> [UserDataService] : artefatos finais
+[RRuntimeService] --> RRuntime : script R
+[PackageService] --> RPackages : leitura de pacotes
+[RRuntimeService] --> RPackages : dependencias
+@enduml

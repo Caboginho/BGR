@@ -1,0 +1,6856 @@
+{
+  "package": "ggplot2",
+  "package_version": "4.0.5",
+  "generated_at": "2026-12-27T20:45:04.755496",
+  "functions": [
+    {
+      "name": "add_gg",
+      "args": [
+        "e1",
+        "e2"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "aes",
+      "args": [
+        "x",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "aes_",
+      "args": [
+        "x",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "aes_all",
+      "args": [
+        "vars"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "aes_auto",
+      "args": [
+        "data"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "aes_q",
+      "args": [
+        "x",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "aes_string",
+      "args": [
+        "x",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "after_scale",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "after_stat",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "alpha",
+      "args": [
+        "colour",
+        "alpha"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "annotate",
+      "args": [
+        "geom",
+        "x",
+        "y",
+        "xmin",
+        "xmax",
+        "ymin",
+        "ymax",
+        "xend",
+        "yend",
+        "na.rm"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "annotation_borders",
+      "args": [
+        "database",
+        "regions",
+        "fill",
+        "colour",
+        "xlim",
+        "ylim"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "annotation_custom",
+      "args": [
+        "grob",
+        "xmin",
+        "xmax",
+        "ymin",
+        "ymax"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "annotation_logticks",
+      "args": [
+        "base",
+        "sides",
+        "outside",
+        "scaled",
+        "short",
+        "mid",
+        "long",
+        "colour",
+        "linewidth",
+        "linetype",
+        "alpha",
+        "color",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "annotation_map",
+      "args": [
+        "map"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "annotation_raster",
+      "args": [
+        "raster",
+        "xmin",
+        "xmax",
+        "ymin",
+        "ymax",
+        "interpolate"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "arrow",
+      "args": [
+        "angle",
+        "length",
+        "ends",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "as_label",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "as_labeller",
+      "args": [
+        "x",
+        "default",
+        "multi_line"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "autolayer",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "autoplot",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "benchplot",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "binned_scale",
+      "args": [
+        "aesthetics",
+        "scale_name",
+        "palette",
+        "name",
+        "breaks",
+        "labels",
+        "limits",
+        "rescaler",
+        "oob",
+        "expand",
+        "na.value",
+        "n.breaks",
+        "nice.breaks",
+        "right",
+        "transform",
+        "trans",
+        "show.limits",
+        "guide",
+        "position",
+        "fallback.palette",
+        "call",
+        "super"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "borders",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "calc_element",
+      "args": [
+        "element",
+        "theme",
+        "verbose",
+        "skip_blank",
+        "call"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "check_device",
+      "args": [
+        "feature",
+        "action",
+        "op",
+        "maybe",
+        "call"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "class_gg",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "class_ggplot",
+      "args": [
+        "data",
+        "layers",
+        "scales",
+        "guides",
+        "mapping",
+        "theme",
+        "coordinates",
+        "facet",
+        "layout",
+        "labels",
+        "meta",
+        "plot_env"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "class_ggplot_built",
+      "args": [
+        "data",
+        "layout",
+        "plot"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "class_labels",
+      "args": [
+        "labels"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "class_mapping",
+      "args": [
+        "x",
+        "env"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "class_theme",
+      "args": [
+        "elements",
+        "complete",
+        "validate"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "combine_vars",
+      "args": [
+        "data",
+        "env",
+        "vars",
+        "drop"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "complete_theme",
+      "args": [
+        "theme",
+        "default"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "continuous_scale",
+      "args": [
+        "aesthetics",
+        "scale_name",
+        "palette",
+        "name",
+        "breaks",
+        "minor_breaks",
+        "n.breaks",
+        "labels",
+        "limits",
+        "rescaler",
+        "oob",
+        "expand",
+        "na.value",
+        "transform",
+        "trans",
+        "guide",
+        "position",
+        "fallback.palette",
+        "call",
+        "super"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coord_cartesian",
+      "args": [
+        "xlim",
+        "ylim",
+        "expand",
+        "default",
+        "clip",
+        "reverse",
+        "ratio"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coord_equal",
+      "args": [
+        "ratio"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coord_fixed",
+      "args": [
+        "ratio"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coord_flip",
+      "args": [
+        "xlim",
+        "ylim",
+        "expand",
+        "clip"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coord_map",
+      "args": [
+        "projection",
+        "parameters",
+        "orientation",
+        "xlim",
+        "ylim",
+        "clip"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coord_munch",
+      "args": [
+        "coord",
+        "data",
+        "range",
+        "segment_length",
+        "is_closed"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coord_polar",
+      "args": [
+        "theta",
+        "start",
+        "direction",
+        "clip"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coord_quickmap",
+      "args": [
+        "xlim",
+        "ylim",
+        "expand",
+        "clip"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coord_radial",
+      "args": [
+        "theta",
+        "start",
+        "end",
+        "thetalim",
+        "rlim",
+        "expand",
+        "direction",
+        "clip",
+        "r.axis.inside",
+        "rotate.angle",
+        "inner.radius",
+        "reverse",
+        "r_axis_inside",
+        "rotate_angle"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coord_sf",
+      "args": [
+        "xlim",
+        "ylim",
+        "expand",
+        "crs",
+        "default_crs",
+        "datum",
+        "label_graticule",
+        "label_axes",
+        "lims_method",
+        "ndiscr",
+        "default",
+        "clip",
+        "reverse"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coord_trans",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coord_transform",
+      "args": [
+        "x",
+        "y",
+        "xlim",
+        "ylim",
+        "limx",
+        "limy",
+        "clip",
+        "expand",
+        "reverse"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cut_interval",
+      "args": [
+        "x",
+        "n",
+        "length"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cut_number",
+      "args": [
+        "x",
+        "n"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cut_width",
+      "args": [
+        "x",
+        "width",
+        "center",
+        "boundary",
+        "closed"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "datetime_scale",
+      "args": [
+        "aesthetics",
+        "transform",
+        "trans",
+        "palette",
+        "breaks",
+        "minor_breaks",
+        "labels",
+        "date_breaks",
+        "date_labels",
+        "date_minor_breaks",
+        "timezone",
+        "guide",
+        "call"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "derive",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "discrete_scale",
+      "args": [
+        "aesthetics",
+        "scale_name",
+        "palette",
+        "name",
+        "breaks",
+        "minor_breaks",
+        "labels",
+        "limits",
+        "expand",
+        "na.translate",
+        "na.value",
+        "drop",
+        "guide",
+        "position",
+        "fallback.palette",
+        "call",
+        "super"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "draw_key_abline",
+      "args": [
+        "data",
+        "params",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "draw_key_blank",
+      "args": [
+        "data",
+        "params",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "draw_key_boxplot",
+      "args": [
+        "data",
+        "params",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "draw_key_crossbar",
+      "args": [
+        "data",
+        "params",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "draw_key_dotplot",
+      "args": [
+        "data",
+        "params",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "draw_key_label",
+      "args": [
+        "data",
+        "params",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "draw_key_linerange",
+      "args": [
+        "data",
+        "params",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "draw_key_path",
+      "args": [
+        "data",
+        "params",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "draw_key_point",
+      "args": [
+        "data",
+        "params",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "draw_key_pointrange",
+      "args": [
+        "data",
+        "params",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "draw_key_polygon",
+      "args": [
+        "data",
+        "params",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "draw_key_rect",
+      "args": [
+        "data",
+        "params",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "draw_key_smooth",
+      "args": [
+        "data",
+        "params",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "draw_key_text",
+      "args": [
+        "data",
+        "params",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "draw_key_timeseries",
+      "args": [
+        "data",
+        "params",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "draw_key_vline",
+      "args": [
+        "data",
+        "params",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "draw_key_vpath",
+      "args": [
+        "data",
+        "params",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dup_axis",
+      "args": [
+        "transform",
+        "name",
+        "breaks",
+        "labels",
+        "guide",
+        "trans"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "el_def",
+      "args": [
+        "class",
+        "inherit",
+        "description"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "element",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "element_blank",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "element_geom",
+      "args": [
+        "ink",
+        "paper",
+        "accent",
+        "linewidth",
+        "borderwidth",
+        "linetype",
+        "bordertype",
+        "family",
+        "fontsize",
+        "pointsize",
+        "pointshape",
+        "colour",
+        "color",
+        "fill"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "element_grob",
+      "args": [
+        "element"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "element_line",
+      "args": [
+        "colour",
+        "linewidth",
+        "linetype",
+        "lineend",
+        "color",
+        "linejoin",
+        "arrow",
+        "arrow.fill",
+        "inherit.blank",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "element_point",
+      "args": [
+        "colour",
+        "shape",
+        "size",
+        "fill",
+        "stroke",
+        "color",
+        "inherit.blank"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "element_polygon",
+      "args": [
+        "fill",
+        "colour",
+        "linewidth",
+        "linetype",
+        "color",
+        "linejoin",
+        "inherit.blank"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "element_rect",
+      "args": [
+        "fill",
+        "colour",
+        "linewidth",
+        "linetype",
+        "color",
+        "linejoin",
+        "inherit.blank",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "element_render",
+      "args": [
+        "theme",
+        "element",
+        "name"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "element_text",
+      "args": [
+        "family",
+        "face",
+        "colour",
+        "size",
+        "hjust",
+        "vjust",
+        "angle",
+        "lineheight",
+        "color",
+        "margin",
+        "debug",
+        "inherit.blank"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "enexpr",
+      "args": [
+        "arg"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "enexprs",
+      "args": [
+        ".named",
+        ".ignore_empty",
+        ".ignore_null",
+        ".unquote_names",
+        ".homonyms",
+        ".check_assign"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "enquo",
+      "args": [
+        "arg"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "enquos",
+      "args": [
+        ".named",
+        ".ignore_empty",
+        ".ignore_null",
+        ".unquote_names",
+        ".homonyms",
+        ".check_assign"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "ensym",
+      "args": [
+        "arg"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "ensyms",
+      "args": [
+        ".named",
+        ".ignore_empty",
+        ".ignore_null",
+        ".unquote_names",
+        ".homonyms",
+        ".check_assign"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "expand_limits",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "expand_scale",
+      "args": [
+        "mult",
+        "add"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "expansion",
+      "args": [
+        "mult",
+        "add"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "expr",
+      "args": [
+        "expr"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "facet_grid",
+      "args": [
+        "rows",
+        "cols",
+        "scales",
+        "space",
+        "shrink",
+        "labeller",
+        "as.table",
+        "switch",
+        "drop",
+        "margins",
+        "axes",
+        "axis.labels",
+        "facets"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "facet_null",
+      "args": [
+        "shrink"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "facet_wrap",
+      "args": [
+        "facets",
+        "nrow",
+        "ncol",
+        "scales",
+        "space",
+        "shrink",
+        "labeller",
+        "as.table",
+        "switch",
+        "drop",
+        "dir",
+        "strip.position",
+        "axes",
+        "axis.labels"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "fill_alpha",
+      "args": [
+        "fill",
+        "alpha"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "find_panel",
+      "args": [
+        "table"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "flip_data",
+      "args": [
+        "data",
+        "flip"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "flipped_names",
+      "args": [
+        "flip"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "fortify",
+      "args": [
+        "model",
+        "data"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "from_theme",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_abline",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "slope",
+        "intercept",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_area",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "orientation",
+        "outline.type",
+        "lineend",
+        "linejoin",
+        "linemitre",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_bar",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "just",
+        "lineend",
+        "linejoin",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "geom_bin2d",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "lineend",
+        "linejoin",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_bin_2d",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "lineend",
+        "linejoin",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_blank",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_boxplot",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "outliers",
+        "outlier.colour",
+        "outlier.color",
+        "outlier.fill",
+        "outlier.shape",
+        "outlier.size",
+        "outlier.stroke",
+        "outlier.alpha",
+        "whisker.colour",
+        "whisker.color",
+        "whisker.linetype",
+        "whisker.linewidth",
+        "staple.colour",
+        "staple.color",
+        "staple.linetype",
+        "staple.linewidth",
+        "median.colour",
+        "median.color",
+        "median.linetype",
+        "median.linewidth",
+        "box.colour",
+        "box.color",
+        "box.linetype",
+        "box.linewidth",
+        "notch",
+        "notchwidth",
+        "staplewidth",
+        "varwidth",
+        "na.rm",
+        "orientation",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "geom_col",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "just",
+        "lineend",
+        "linejoin",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_contour",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "bins",
+        "binwidth",
+        "breaks",
+        "arrow",
+        "arrow.fill",
+        "lineend",
+        "linejoin",
+        "linemitre",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_contour_filled",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "bins",
+        "binwidth",
+        "breaks",
+        "rule",
+        "lineend",
+        "linejoin",
+        "linemitre",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_count",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_crossbar",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "middle.colour",
+        "middle.color",
+        "middle.linetype",
+        "middle.linewidth",
+        "box.colour",
+        "box.color",
+        "box.linetype",
+        "box.linewidth",
+        "fatten",
+        "na.rm",
+        "orientation",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "geom_curve",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "curvature",
+        "angle",
+        "ncp",
+        "arrow",
+        "arrow.fill",
+        "lineend",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_density",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "outline.type",
+        "lineend",
+        "linejoin",
+        "linemitre",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "geom_density2d",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "contour_var",
+        "lineend",
+        "linejoin",
+        "linemitre",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "geom_density2d_filled",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "contour_var",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "geom_density_2d",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "contour_var",
+        "lineend",
+        "linejoin",
+        "linemitre",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "geom_density_2d_filled",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "contour_var",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "geom_dotplot",
+      "args": [
+        "mapping",
+        "data",
+        "position",
+        "binwidth",
+        "binaxis",
+        "method",
+        "binpositions",
+        "stackdir",
+        "stackratio",
+        "dotsize",
+        "stackgroups",
+        "origin",
+        "right",
+        "width",
+        "drop",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "geom_errorbar",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "orientation",
+        "lineend",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "geom_errorbarh",
+      "args": [
+        "orientation"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "geom_freqpoly",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_function",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "arrow",
+        "arrow.fill",
+        "lineend",
+        "linejoin",
+        "linemitre",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_hex",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "lineend",
+        "linejoin",
+        "linemitre",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_histogram",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "binwidth",
+        "bins",
+        "orientation",
+        "lineend",
+        "linejoin",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "geom_hline",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "yintercept",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_jitter",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "width",
+        "height",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_label",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "parse",
+        "label.padding",
+        "label.r",
+        "label.size",
+        "border.colour",
+        "border.color",
+        "text.colour",
+        "text.color",
+        "size.unit",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_line",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "orientation",
+        "arrow",
+        "arrow.fill",
+        "lineend",
+        "linejoin",
+        "linemitre",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_linerange",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "orientation",
+        "lineend",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_map",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "map",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_path",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "arrow",
+        "arrow.fill",
+        "lineend",
+        "linejoin",
+        "linemitre",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_point",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_pointrange",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "orientation",
+        "fatten",
+        "lineend",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_polygon",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "rule",
+        "lineend",
+        "linejoin",
+        "linemitre",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_qq",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "distribution",
+        "dparams",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_qq_line",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "distribution",
+        "dparams",
+        "line.p",
+        "fullrange",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_quantile",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "arrow",
+        "arrow.fill",
+        "lineend",
+        "linejoin",
+        "linemitre",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_raster",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "interpolate",
+        "hjust",
+        "vjust",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_rect",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "lineend",
+        "linejoin",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_ribbon",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "orientation",
+        "lineend",
+        "linejoin",
+        "linemitre",
+        "outline.type",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_rug",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "lineend",
+        "sides",
+        "outside",
+        "length",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_segment",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "arrow",
+        "arrow.fill",
+        "lineend",
+        "linejoin",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_sf",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_sf_label",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "parse",
+        "label.padding",
+        "label.r",
+        "label.size",
+        "border.colour",
+        "border.color",
+        "text.colour",
+        "text.color",
+        "na.rm",
+        "show.legend",
+        "inherit.aes",
+        "fun.geometry"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_sf_text",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "parse",
+        "check_overlap",
+        "na.rm",
+        "show.legend",
+        "inherit.aes",
+        "fun.geometry"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_smooth",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "method",
+        "formula",
+        "se",
+        "na.rm",
+        "orientation",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_spoke",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "arrow",
+        "arrow.fill",
+        "lineend",
+        "linejoin",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_step",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "orientation",
+        "lineend",
+        "linejoin",
+        "linemitre",
+        "arrow",
+        "arrow.fill",
+        "direction",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_text",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "parse",
+        "check_overlap",
+        "size.unit",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_tile",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "lineend",
+        "linejoin",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_violin",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "trim",
+        "bounds",
+        "quantile.colour",
+        "quantile.color",
+        "quantile.linetype",
+        "quantile.linewidth",
+        "draw_quantiles",
+        "scale",
+        "na.rm",
+        "orientation",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "geom_vline",
+      "args": [
+        "mapping",
+        "data",
+        "stat",
+        "position",
+        "xintercept",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "get_alt_text",
+      "args": [
+        "p"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "get_element_tree",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "get_geom_defaults",
+      "args": [
+        "geom",
+        "theme"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "get_guide_data",
+      "args": [
+        "plot",
+        "aesthetic",
+        "panel"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "get_labs",
+      "args": [
+        "plot"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "get_last_plot",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "get_layer_data",
+      "args": [
+        "plot",
+        "i"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "get_layer_grob",
+      "args": [
+        "plot",
+        "i"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "get_panel_scales",
+      "args": [
+        "plot",
+        "i",
+        "j"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "get_strip_labels",
+      "args": [
+        "plot"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "get_theme",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "gg_dep",
+      "args": [
+        "version",
+        "msg"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "gg_par",
+      "args": [
+        "stroke",
+        "pointsize"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "ggplot",
+      "args": [
+        "data",
+        "mapping",
+        "environment"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "ggplotGrob",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "ggplot_add",
+      "args": [
+        "object",
+        "plot"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "ggplot_build",
+      "args": [
+        "plot"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "ggplot_gtable",
+      "args": [
+        "data"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "ggproto",
+      "args": [
+        "_class",
+        "_inherit"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "ggproto_parent",
+      "args": [
+        "parent",
+        "self"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "ggsave",
+      "args": [
+        "filename",
+        "plot",
+        "device",
+        "path",
+        "scale",
+        "width",
+        "height",
+        "units",
+        "dpi",
+        "limitsize",
+        "bg",
+        "create.dir"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "ggtitle",
+      "args": [
+        "label",
+        "subtitle"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "guide_axis",
+      "args": [
+        "title",
+        "theme",
+        "check.overlap",
+        "angle",
+        "n.dodge",
+        "minor.ticks",
+        "cap",
+        "order",
+        "position"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "guide_axis_logticks",
+      "args": [
+        "long",
+        "mid",
+        "short",
+        "prescale.base",
+        "negative.small",
+        "short.theme",
+        "expanded",
+        "cap",
+        "theme",
+        "prescale_base",
+        "negative_small",
+        "short_theme"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "guide_axis_stack",
+      "args": [
+        "first",
+        "title",
+        "theme",
+        "spacing",
+        "order",
+        "position"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "guide_axis_theta",
+      "args": [
+        "title",
+        "theme",
+        "angle",
+        "minor.ticks",
+        "cap",
+        "order",
+        "position"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "guide_bins",
+      "args": [
+        "title",
+        "theme",
+        "angle",
+        "position",
+        "direction",
+        "override.aes",
+        "reverse",
+        "order",
+        "show.limits"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "guide_colorbar",
+      "args": [
+        "title",
+        "theme",
+        "nbin",
+        "display",
+        "raster",
+        "alpha",
+        "draw.ulim",
+        "draw.llim",
+        "angle",
+        "position",
+        "direction",
+        "reverse",
+        "order",
+        "available_aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "guide_colorsteps",
+      "args": [
+        "title",
+        "theme",
+        "alpha",
+        "angle",
+        "even.steps",
+        "show.limits",
+        "direction",
+        "position",
+        "reverse",
+        "order",
+        "available_aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "guide_colourbar",
+      "args": [
+        "title",
+        "theme",
+        "nbin",
+        "display",
+        "raster",
+        "alpha",
+        "draw.ulim",
+        "draw.llim",
+        "angle",
+        "position",
+        "direction",
+        "reverse",
+        "order",
+        "available_aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "guide_coloursteps",
+      "args": [
+        "title",
+        "theme",
+        "alpha",
+        "angle",
+        "even.steps",
+        "show.limits",
+        "direction",
+        "position",
+        "reverse",
+        "order",
+        "available_aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "guide_custom",
+      "args": [
+        "grob",
+        "width",
+        "height",
+        "title",
+        "theme",
+        "position",
+        "order"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "guide_gengrob",
+      "args": [
+        "guide",
+        "theme"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "guide_geom",
+      "args": [
+        "guide",
+        "layers",
+        "default_mapping"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "guide_legend",
+      "args": [
+        "title",
+        "theme",
+        "position",
+        "direction",
+        "override.aes",
+        "nrow",
+        "ncol",
+        "reverse",
+        "order"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "guide_merge",
+      "args": [
+        "guide",
+        "new_guide"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Transformacoes"
+    },
+    {
+      "name": "guide_none",
+      "args": [
+        "title",
+        "position"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "guide_train",
+      "args": [
+        "guide",
+        "scale",
+        "aesthetic"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "guide_transform",
+      "args": [
+        "guide",
+        "coord",
+        "panel_params"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "guides",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "has_flipped_aes",
+      "args": [
+        "data",
+        "params",
+        "main_is_orthogonal",
+        "range_is_orthogonal",
+        "group_has_equal",
+        "ambiguous",
+        "main_is_continuous",
+        "main_is_optional",
+        "default"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is.Coord",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is.facet",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is.ggplot",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "is.ggproto",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "is.theme",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is_coord",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is_facet",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is_geom",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is_ggplot",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "is_ggproto",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "is_guide",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is_guides",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is_layer",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is_mapping",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is_margin",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is_position",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is_scale",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is_stat",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is_theme",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is_theme_element",
+      "args": [
+        "x",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is_waiver",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "label_both",
+      "args": [
+        "labels",
+        "multi_line",
+        "sep"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "label_bquote",
+      "args": [
+        "rows",
+        "cols",
+        "default"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "label_context",
+      "args": [
+        "labels",
+        "multi_line",
+        "sep"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "label_parsed",
+      "args": [
+        "labels",
+        "multi_line"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "label_value",
+      "args": [
+        "labels",
+        "multi_line"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "label_wrap_gen",
+      "args": [
+        "width",
+        "multi_line"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "labeller",
+      "args": [
+        ".rows",
+        ".cols",
+        "keep.as.numeric",
+        ".multi_line",
+        ".default"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "labs",
+      "args": [
+        "title",
+        "subtitle",
+        "caption",
+        "tag",
+        "dictionary",
+        "alt",
+        "alt_insight"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "last_plot",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "layer",
+      "args": [
+        "geom",
+        "stat",
+        "data",
+        "mapping",
+        "position",
+        "params",
+        "inherit.aes",
+        "check.aes",
+        "check.param",
+        "show.legend",
+        "key_glyph",
+        "layout",
+        "layer_class"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "layer_data",
+      "args": [
+        "plot",
+        "i"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "layer_grob",
+      "args": [
+        "plot",
+        "i"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "layer_scales",
+      "args": [
+        "plot",
+        "i",
+        "j"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "layer_sf",
+      "args": [
+        "geom",
+        "stat",
+        "data",
+        "mapping",
+        "position",
+        "params",
+        "inherit.aes",
+        "check.aes",
+        "check.param",
+        "show.legend"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "lims",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "make_constructor",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "map_data",
+      "args": [
+        "map",
+        "region",
+        "exact"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "margin",
+      "args": [
+        "t",
+        "r",
+        "b",
+        "l",
+        "unit"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "margin_auto",
+      "args": [
+        "t",
+        "r",
+        "b",
+        "l",
+        "unit"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "margin_part",
+      "args": [
+        "t",
+        "r",
+        "b",
+        "l",
+        "unit"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "max_height",
+      "args": [
+        "grobs",
+        "value_only"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "max_width",
+      "args": [
+        "grobs",
+        "value_only"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "mean_cl_boot",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "mean_cl_normal",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "mean_sdl",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "mean_se",
+      "args": [
+        "x",
+        "mult"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "median_hilow",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "merge_element",
+      "args": [
+        "new",
+        "old"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Transformacoes"
+    },
+    {
+      "name": "new_guide",
+      "args": [
+        "available_aes",
+        "super"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "old_guide",
+      "args": [
+        "guide"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "panel_cols",
+      "args": [
+        "table"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "panel_rows",
+      "args": [
+        "table"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "pattern_alpha",
+      "args": [
+        "x",
+        "alpha"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "position_dodge",
+      "args": [
+        "width",
+        "preserve",
+        "orientation",
+        "reverse"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "position_dodge2",
+      "args": [
+        "width",
+        "preserve",
+        "padding",
+        "reverse"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "position_fill",
+      "args": [
+        "vjust",
+        "reverse"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "position_identity",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "position_jitter",
+      "args": [
+        "width",
+        "height",
+        "seed"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "position_jitterdodge",
+      "args": [
+        "jitter.width",
+        "jitter.height",
+        "dodge.width",
+        "reverse",
+        "seed"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "position_nudge",
+      "args": [
+        "x",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "position_stack",
+      "args": [
+        "vjust",
+        "reverse"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "qplot",
+      "args": [
+        "x",
+        "y",
+        "data",
+        "facets",
+        "margins",
+        "geom",
+        "xlim",
+        "ylim",
+        "log",
+        "main",
+        "xlab",
+        "ylab",
+        "asp",
+        "stat",
+        "position"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "quickplot",
+      "args": [
+        "x",
+        "y",
+        "data",
+        "facets",
+        "margins",
+        "geom",
+        "xlim",
+        "ylim",
+        "log",
+        "main",
+        "xlab",
+        "ylab",
+        "asp",
+        "stat",
+        "position"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "quo",
+      "args": [
+        "expr"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "quo_name",
+      "args": [
+        "quo"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "quos",
+      "args": [
+        ".named",
+        ".ignore_empty",
+        ".unquote_names"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "register_theme_elements",
+      "args": [
+        "element_tree",
+        "complete"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rel",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "remove_missing",
+      "args": [
+        "df",
+        "na.rm",
+        "vars",
+        "name",
+        "finite"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "render_axes",
+      "args": [
+        "x",
+        "y",
+        "coord",
+        "theme",
+        "transpose"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "render_strips",
+      "args": [
+        "x",
+        "y",
+        "labeller",
+        "theme"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "replace_theme",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "reset_geom_defaults",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "reset_stat_defaults",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "reset_theme_settings",
+      "args": [
+        "reset_current"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "resolution",
+      "args": [
+        "x",
+        "zero",
+        "discrete"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_alpha",
+      "args": [
+        "name",
+        "range",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_alpha_binned",
+      "args": [
+        "name",
+        "range",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_alpha_continuous",
+      "args": [
+        "name",
+        "range",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_alpha_date",
+      "args": [
+        "name",
+        "range",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_alpha_datetime",
+      "args": [
+        "name",
+        "range",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_alpha_discrete",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_alpha_identity",
+      "args": [
+        "name",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_alpha_manual",
+      "args": [
+        "values",
+        "breaks",
+        "na.value",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_alpha_ordinal",
+      "args": [
+        "name",
+        "range",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_binned",
+      "args": [
+        "palette",
+        "aesthetics",
+        "guide",
+        "na.value",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_brewer",
+      "args": [
+        "name",
+        "type",
+        "palette",
+        "direction",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_continuous",
+      "args": [
+        "palette",
+        "aesthetics",
+        "guide",
+        "na.value",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_date",
+      "args": [
+        "name",
+        "low",
+        "high",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_datetime",
+      "args": [
+        "name",
+        "low",
+        "high",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_discrete",
+      "args": [
+        "palette",
+        "aesthetics",
+        "na.value",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_distiller",
+      "args": [
+        "name",
+        "type",
+        "palette",
+        "direction",
+        "values",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "scale_color_fermenter",
+      "args": [
+        "name",
+        "type",
+        "palette",
+        "direction",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_gradient",
+      "args": [
+        "name",
+        "low",
+        "high",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_gradient2",
+      "args": [
+        "name",
+        "low",
+        "mid",
+        "high",
+        "midpoint",
+        "space",
+        "na.value",
+        "transform",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_gradientn",
+      "args": [
+        "name",
+        "colours",
+        "values",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics",
+        "colors"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_grey",
+      "args": [
+        "name",
+        "start",
+        "end",
+        "na.value",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_hue",
+      "args": [
+        "name",
+        "h",
+        "c",
+        "l",
+        "h.start",
+        "direction",
+        "na.value",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_identity",
+      "args": [
+        "name",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_manual",
+      "args": [
+        "values",
+        "aesthetics",
+        "breaks",
+        "na.value"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_ordinal",
+      "args": [
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_steps",
+      "args": [
+        "name",
+        "low",
+        "high",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_steps2",
+      "args": [
+        "name",
+        "low",
+        "mid",
+        "high",
+        "midpoint",
+        "space",
+        "na.value",
+        "transform",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_stepsn",
+      "args": [
+        "name",
+        "colours",
+        "values",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics",
+        "colors"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_viridis_b",
+      "args": [
+        "name",
+        "alpha",
+        "begin",
+        "end",
+        "direction",
+        "option",
+        "values",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_viridis_c",
+      "args": [
+        "name",
+        "alpha",
+        "begin",
+        "end",
+        "direction",
+        "option",
+        "values",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_color_viridis_d",
+      "args": [
+        "name",
+        "alpha",
+        "begin",
+        "end",
+        "direction",
+        "option",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_binned",
+      "args": [
+        "palette",
+        "aesthetics",
+        "guide",
+        "na.value",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_brewer",
+      "args": [
+        "name",
+        "type",
+        "palette",
+        "direction",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_continuous",
+      "args": [
+        "palette",
+        "aesthetics",
+        "guide",
+        "na.value",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_date",
+      "args": [
+        "name",
+        "low",
+        "high",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_datetime",
+      "args": [
+        "name",
+        "low",
+        "high",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_discrete",
+      "args": [
+        "palette",
+        "aesthetics",
+        "na.value",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_distiller",
+      "args": [
+        "name",
+        "type",
+        "palette",
+        "direction",
+        "values",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "scale_colour_fermenter",
+      "args": [
+        "name",
+        "type",
+        "palette",
+        "direction",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_gradient",
+      "args": [
+        "name",
+        "low",
+        "high",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_gradient2",
+      "args": [
+        "name",
+        "low",
+        "mid",
+        "high",
+        "midpoint",
+        "space",
+        "na.value",
+        "transform",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_gradientn",
+      "args": [
+        "name",
+        "colours",
+        "values",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics",
+        "colors"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_grey",
+      "args": [
+        "name",
+        "start",
+        "end",
+        "na.value",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_hue",
+      "args": [
+        "name",
+        "h",
+        "c",
+        "l",
+        "h.start",
+        "direction",
+        "na.value",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_identity",
+      "args": [
+        "name",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_manual",
+      "args": [
+        "values",
+        "aesthetics",
+        "breaks",
+        "na.value"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_ordinal",
+      "args": [
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_steps",
+      "args": [
+        "name",
+        "low",
+        "high",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_steps2",
+      "args": [
+        "name",
+        "low",
+        "mid",
+        "high",
+        "midpoint",
+        "space",
+        "na.value",
+        "transform",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_stepsn",
+      "args": [
+        "name",
+        "colours",
+        "values",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics",
+        "colors"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_viridis_b",
+      "args": [
+        "name",
+        "alpha",
+        "begin",
+        "end",
+        "direction",
+        "option",
+        "values",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_viridis_c",
+      "args": [
+        "name",
+        "alpha",
+        "begin",
+        "end",
+        "direction",
+        "option",
+        "values",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_colour_viridis_d",
+      "args": [
+        "name",
+        "alpha",
+        "begin",
+        "end",
+        "direction",
+        "option",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_continuous_identity",
+      "args": [
+        "aesthetics",
+        "name",
+        "guide"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_discrete_identity",
+      "args": [
+        "aesthetics",
+        "name",
+        "guide"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_discrete_manual",
+      "args": [
+        "aesthetics",
+        "values",
+        "breaks"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_binned",
+      "args": [
+        "palette",
+        "aesthetics",
+        "guide",
+        "na.value",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_brewer",
+      "args": [
+        "name",
+        "type",
+        "palette",
+        "direction",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_continuous",
+      "args": [
+        "palette",
+        "aesthetics",
+        "guide",
+        "na.value",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_date",
+      "args": [
+        "name",
+        "low",
+        "high",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_datetime",
+      "args": [
+        "name",
+        "low",
+        "high",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_discrete",
+      "args": [
+        "palette",
+        "aesthetics",
+        "na.value",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_distiller",
+      "args": [
+        "name",
+        "type",
+        "palette",
+        "direction",
+        "values",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "scale_fill_fermenter",
+      "args": [
+        "name",
+        "type",
+        "palette",
+        "direction",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_gradient",
+      "args": [
+        "name",
+        "low",
+        "high",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_gradient2",
+      "args": [
+        "name",
+        "low",
+        "mid",
+        "high",
+        "midpoint",
+        "space",
+        "na.value",
+        "transform",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_gradientn",
+      "args": [
+        "name",
+        "colours",
+        "values",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics",
+        "colors"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_grey",
+      "args": [
+        "name",
+        "start",
+        "end",
+        "na.value",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_hue",
+      "args": [
+        "name",
+        "h",
+        "c",
+        "l",
+        "h.start",
+        "direction",
+        "na.value",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_identity",
+      "args": [
+        "name",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_manual",
+      "args": [
+        "values",
+        "aesthetics",
+        "breaks",
+        "na.value"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_ordinal",
+      "args": [
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_steps",
+      "args": [
+        "name",
+        "low",
+        "high",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_steps2",
+      "args": [
+        "name",
+        "low",
+        "mid",
+        "high",
+        "midpoint",
+        "space",
+        "na.value",
+        "transform",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_stepsn",
+      "args": [
+        "name",
+        "colours",
+        "values",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics",
+        "colors"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_viridis_b",
+      "args": [
+        "name",
+        "alpha",
+        "begin",
+        "end",
+        "direction",
+        "option",
+        "values",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_viridis_c",
+      "args": [
+        "name",
+        "alpha",
+        "begin",
+        "end",
+        "direction",
+        "option",
+        "values",
+        "space",
+        "na.value",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_fill_viridis_d",
+      "args": [
+        "name",
+        "alpha",
+        "begin",
+        "end",
+        "direction",
+        "option",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_linetype",
+      "args": [
+        "name",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_linetype_binned",
+      "args": [
+        "name",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_linetype_continuous",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_linetype_discrete",
+      "args": [
+        "name",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_linetype_identity",
+      "args": [
+        "name",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_linetype_manual",
+      "args": [
+        "values",
+        "breaks",
+        "na.value",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_linewidth",
+      "args": [
+        "name",
+        "breaks",
+        "labels",
+        "limits",
+        "range",
+        "transform",
+        "trans",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_linewidth_binned",
+      "args": [
+        "name",
+        "breaks",
+        "labels",
+        "limits",
+        "range",
+        "n.breaks",
+        "nice.breaks",
+        "transform",
+        "trans",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_linewidth_continuous",
+      "args": [
+        "name",
+        "breaks",
+        "labels",
+        "limits",
+        "range",
+        "transform",
+        "trans",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_linewidth_date",
+      "args": [
+        "name",
+        "range",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_linewidth_datetime",
+      "args": [
+        "name",
+        "range",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_linewidth_discrete",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_linewidth_identity",
+      "args": [
+        "name",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_linewidth_manual",
+      "args": [
+        "values",
+        "breaks",
+        "na.value",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_linewidth_ordinal",
+      "args": [
+        "name",
+        "range",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_radius",
+      "args": [
+        "name",
+        "breaks",
+        "labels",
+        "limits",
+        "range",
+        "transform",
+        "trans",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_shape",
+      "args": [
+        "name",
+        "solid",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_shape_binned",
+      "args": [
+        "name",
+        "solid",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_shape_continuous",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_shape_discrete",
+      "args": [
+        "name",
+        "solid",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_shape_identity",
+      "args": [
+        "name",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_shape_manual",
+      "args": [
+        "values",
+        "breaks",
+        "na.value",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_shape_ordinal",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_size",
+      "args": [
+        "name",
+        "breaks",
+        "labels",
+        "limits",
+        "range",
+        "transform",
+        "trans",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_size_area",
+      "args": [
+        "name",
+        "max_size",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_size_binned",
+      "args": [
+        "name",
+        "breaks",
+        "labels",
+        "limits",
+        "range",
+        "n.breaks",
+        "nice.breaks",
+        "transform",
+        "trans",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_size_binned_area",
+      "args": [
+        "name",
+        "max_size",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_size_continuous",
+      "args": [
+        "name",
+        "breaks",
+        "labels",
+        "limits",
+        "range",
+        "transform",
+        "trans",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_size_date",
+      "args": [
+        "name",
+        "range",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_size_datetime",
+      "args": [
+        "name",
+        "range",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_size_discrete",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_size_identity",
+      "args": [
+        "name",
+        "guide",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_size_manual",
+      "args": [
+        "values",
+        "breaks",
+        "na.value",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_size_ordinal",
+      "args": [
+        "name",
+        "range",
+        "aesthetics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_type",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_x_binned",
+      "args": [
+        "name",
+        "n.breaks",
+        "nice.breaks",
+        "breaks",
+        "labels",
+        "limits",
+        "expand",
+        "oob",
+        "na.value",
+        "right",
+        "show.limits",
+        "transform",
+        "trans",
+        "guide",
+        "position"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_x_continuous",
+      "args": [
+        "name",
+        "breaks",
+        "minor_breaks",
+        "n.breaks",
+        "labels",
+        "limits",
+        "expand",
+        "oob",
+        "na.value",
+        "transform",
+        "trans",
+        "guide",
+        "position",
+        "sec.axis"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_x_date",
+      "args": [
+        "name",
+        "breaks",
+        "date_breaks",
+        "labels",
+        "date_labels",
+        "minor_breaks",
+        "date_minor_breaks",
+        "limits",
+        "expand",
+        "oob",
+        "guide",
+        "position",
+        "sec.axis"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_x_datetime",
+      "args": [
+        "name",
+        "breaks",
+        "date_breaks",
+        "labels",
+        "date_labels",
+        "minor_breaks",
+        "date_minor_breaks",
+        "timezone",
+        "limits",
+        "expand",
+        "oob",
+        "guide",
+        "position",
+        "sec.axis"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_x_discrete",
+      "args": [
+        "name",
+        "palette",
+        "expand",
+        "guide",
+        "position",
+        "sec.axis",
+        "continuous.limits"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_x_log10",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_x_reverse",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_x_sqrt",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_x_time",
+      "args": [
+        "name",
+        "breaks",
+        "date_breaks",
+        "minor_breaks",
+        "date_minor_breaks",
+        "labels",
+        "date_labels",
+        "limits",
+        "expand",
+        "oob",
+        "na.value",
+        "guide",
+        "position",
+        "sec.axis"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_y_binned",
+      "args": [
+        "name",
+        "n.breaks",
+        "nice.breaks",
+        "breaks",
+        "labels",
+        "limits",
+        "expand",
+        "oob",
+        "na.value",
+        "right",
+        "show.limits",
+        "transform",
+        "trans",
+        "guide",
+        "position"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_y_continuous",
+      "args": [
+        "name",
+        "breaks",
+        "minor_breaks",
+        "n.breaks",
+        "labels",
+        "limits",
+        "expand",
+        "oob",
+        "na.value",
+        "transform",
+        "trans",
+        "guide",
+        "position",
+        "sec.axis"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_y_date",
+      "args": [
+        "name",
+        "breaks",
+        "date_breaks",
+        "labels",
+        "date_labels",
+        "minor_breaks",
+        "date_minor_breaks",
+        "limits",
+        "expand",
+        "oob",
+        "guide",
+        "position",
+        "sec.axis"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_y_datetime",
+      "args": [
+        "name",
+        "breaks",
+        "date_breaks",
+        "labels",
+        "date_labels",
+        "minor_breaks",
+        "date_minor_breaks",
+        "timezone",
+        "limits",
+        "expand",
+        "oob",
+        "guide",
+        "position",
+        "sec.axis"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_y_discrete",
+      "args": [
+        "name",
+        "palette",
+        "expand",
+        "guide",
+        "position",
+        "sec.axis",
+        "continuous.limits"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_y_log10",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_y_reverse",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_y_sqrt",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "scale_y_time",
+      "args": [
+        "name",
+        "breaks",
+        "date_breaks",
+        "minor_breaks",
+        "date_minor_breaks",
+        "labels",
+        "date_labels",
+        "limits",
+        "expand",
+        "oob",
+        "na.value",
+        "guide",
+        "position",
+        "sec.axis"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "sec_axis",
+      "args": [
+        "transform",
+        "name",
+        "breaks",
+        "labels",
+        "guide",
+        "trans"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "set_last_plot",
+      "args": [
+        "value"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "set_theme",
+      "args": [
+        "new"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "sf_transform_xy",
+      "args": [
+        "data",
+        "target_crs",
+        "source_crs",
+        "authority_compliant"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "should_stop",
+      "args": [
+        "expr"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stage",
+      "args": [
+        "start",
+        "after_stat",
+        "after_scale"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "standardise_aes_names",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_align",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_bin",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "orientation",
+        "binwidth",
+        "bins",
+        "center",
+        "boundary",
+        "closed",
+        "pad",
+        "breaks",
+        "drop",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_bin2d",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "binwidth",
+        "bins",
+        "breaks",
+        "drop",
+        "boundary",
+        "closed",
+        "center",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_bin_2d",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "binwidth",
+        "bins",
+        "breaks",
+        "drop",
+        "boundary",
+        "closed",
+        "center",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_bin_hex",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "binwidth",
+        "bins",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_binhex",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "binwidth",
+        "bins",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_boxplot",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "orientation",
+        "coef",
+        "quantile.type",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "stat_connect",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "connection",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_contour",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "bins",
+        "binwidth",
+        "breaks",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_contour_filled",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "bins",
+        "binwidth",
+        "breaks",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_count",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "orientation",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_density",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "orientation",
+        "bw",
+        "adjust",
+        "kernel",
+        "n",
+        "trim",
+        "bounds",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "stat_density2d",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "contour",
+        "contour_var",
+        "h",
+        "adjust",
+        "n",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "stat_density2d_filled",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "contour",
+        "contour_var",
+        "h",
+        "adjust",
+        "n",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "stat_density_2d",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "contour",
+        "contour_var",
+        "h",
+        "adjust",
+        "n",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "stat_density_2d_filled",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "contour",
+        "contour_var",
+        "h",
+        "adjust",
+        "n",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "stat_ecdf",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "n",
+        "pad",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_ellipse",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "type",
+        "level",
+        "segments",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_function",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "fun",
+        "xlim",
+        "n",
+        "args",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_identity",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_manual",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "fun",
+        "args",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_qq",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "distribution",
+        "dparams",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_qq_line",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "distribution",
+        "dparams",
+        "line.p",
+        "fullrange",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_quantile",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "quantiles",
+        "formula",
+        "method",
+        "method.args",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_sf",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_sf_coordinates",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "na.rm",
+        "show.legend",
+        "inherit.aes",
+        "fun.geometry"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_smooth",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "orientation",
+        "method",
+        "formula",
+        "se",
+        "n",
+        "span",
+        "fullrange",
+        "xseq",
+        "level",
+        "method.args",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_spoke",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_sum",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_summary",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "fun.data",
+        "fun",
+        "fun.max",
+        "fun.min",
+        "fun.args",
+        "na.rm",
+        "orientation",
+        "show.legend",
+        "inherit.aes",
+        "fun.y",
+        "fun.ymin",
+        "fun.ymax"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_summary2d",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_summary_2d",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "binwidth",
+        "bins",
+        "breaks",
+        "drop",
+        "fun",
+        "fun.args",
+        "boundary",
+        "closed",
+        "center",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_summary_bin",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "fun.data",
+        "fun",
+        "fun.max",
+        "fun.min",
+        "fun.args",
+        "bins",
+        "binwidth",
+        "breaks",
+        "na.rm",
+        "orientation",
+        "show.legend",
+        "inherit.aes",
+        "fun.y",
+        "fun.ymin",
+        "fun.ymax"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_summary_hex",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "binwidth",
+        "bins",
+        "drop",
+        "fun",
+        "fun.args",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_unique",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stat_ydensity",
+      "args": [
+        "mapping",
+        "data",
+        "geom",
+        "position",
+        "orientation",
+        "bw",
+        "adjust",
+        "kernel",
+        "trim",
+        "scale",
+        "drop",
+        "bounds",
+        "quantiles",
+        "na.rm",
+        "show.legend",
+        "inherit.aes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "summarise_coord",
+      "args": [
+        "p"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "summarise_layers",
+      "args": [
+        "p"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "summarise_layout",
+      "args": [
+        "p"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "sym",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "syms",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme",
+      "args": [
+        "line",
+        "rect",
+        "text",
+        "title",
+        "point",
+        "polygon",
+        "geom",
+        "spacing",
+        "margins",
+        "aspect.ratio",
+        "axis.title",
+        "axis.title.x",
+        "axis.title.x.top",
+        "axis.title.x.bottom",
+        "axis.title.y",
+        "axis.title.y.left",
+        "axis.title.y.right",
+        "axis.text",
+        "axis.text.x",
+        "axis.text.x.top",
+        "axis.text.x.bottom",
+        "axis.text.y",
+        "axis.text.y.left",
+        "axis.text.y.right",
+        "axis.text.theta",
+        "axis.text.r",
+        "axis.ticks",
+        "axis.ticks.x",
+        "axis.ticks.x.top",
+        "axis.ticks.x.bottom",
+        "axis.ticks.y",
+        "axis.ticks.y.left",
+        "axis.ticks.y.right",
+        "axis.ticks.theta",
+        "axis.ticks.r",
+        "axis.minor.ticks.x.top",
+        "axis.minor.ticks.x.bottom",
+        "axis.minor.ticks.y.left",
+        "axis.minor.ticks.y.right",
+        "axis.minor.ticks.theta",
+        "axis.minor.ticks.r",
+        "axis.ticks.length",
+        "axis.ticks.length.x",
+        "axis.ticks.length.x.top",
+        "axis.ticks.length.x.bottom",
+        "axis.ticks.length.y",
+        "axis.ticks.length.y.left",
+        "axis.ticks.length.y.right",
+        "axis.ticks.length.theta",
+        "axis.ticks.length.r",
+        "axis.minor.ticks.length",
+        "axis.minor.ticks.length.x",
+        "axis.minor.ticks.length.x.top",
+        "axis.minor.ticks.length.x.bottom",
+        "axis.minor.ticks.length.y",
+        "axis.minor.ticks.length.y.left",
+        "axis.minor.ticks.length.y.right",
+        "axis.minor.ticks.length.theta",
+        "axis.minor.ticks.length.r",
+        "axis.line",
+        "axis.line.x",
+        "axis.line.x.top",
+        "axis.line.x.bottom",
+        "axis.line.y",
+        "axis.line.y.left",
+        "axis.line.y.right",
+        "axis.line.theta",
+        "axis.line.r",
+        "legend.background",
+        "legend.margin",
+        "legend.spacing",
+        "legend.spacing.x",
+        "legend.spacing.y",
+        "legend.key",
+        "legend.key.size",
+        "legend.key.height",
+        "legend.key.width",
+        "legend.key.spacing",
+        "legend.key.spacing.x",
+        "legend.key.spacing.y",
+        "legend.key.justification",
+        "legend.frame",
+        "legend.ticks",
+        "legend.ticks.length",
+        "legend.axis.line",
+        "legend.text",
+        "legend.text.position",
+        "legend.title",
+        "legend.title.position",
+        "legend.position",
+        "legend.position.inside",
+        "legend.direction",
+        "legend.byrow",
+        "legend.justification",
+        "legend.justification.top",
+        "legend.justification.bottom",
+        "legend.justification.left",
+        "legend.justification.right",
+        "legend.justification.inside",
+        "legend.location",
+        "legend.box",
+        "legend.box.just",
+        "legend.box.margin",
+        "legend.box.background",
+        "legend.box.spacing",
+        "panel.background",
+        "panel.border",
+        "panel.spacing",
+        "panel.spacing.x",
+        "panel.spacing.y",
+        "panel.grid",
+        "panel.grid.major",
+        "panel.grid.minor",
+        "panel.grid.major.x",
+        "panel.grid.major.y",
+        "panel.grid.minor.x",
+        "panel.grid.minor.y",
+        "panel.ontop",
+        "panel.widths",
+        "panel.heights",
+        "plot.background",
+        "plot.title",
+        "plot.title.position",
+        "plot.subtitle",
+        "plot.caption",
+        "plot.caption.position",
+        "plot.tag",
+        "plot.tag.position",
+        "plot.tag.location",
+        "plot.margin",
+        "strip.background",
+        "strip.background.x",
+        "strip.background.y",
+        "strip.clip",
+        "strip.placement",
+        "strip.text",
+        "strip.text.x",
+        "strip.text.x.bottom",
+        "strip.text.x.top",
+        "strip.text.y",
+        "strip.text.y.left",
+        "strip.text.y.right",
+        "strip.switch.pad.grid",
+        "strip.switch.pad.wrap",
+        "complete",
+        "validate"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_bw",
+      "args": [
+        "base_size",
+        "base_family",
+        "header_family",
+        "base_line_size",
+        "base_rect_size",
+        "ink",
+        "paper",
+        "accent"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_classic",
+      "args": [
+        "base_size",
+        "base_family",
+        "header_family",
+        "base_line_size",
+        "base_rect_size",
+        "ink",
+        "paper",
+        "accent"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_dark",
+      "args": [
+        "base_size",
+        "base_family",
+        "header_family",
+        "base_line_size",
+        "base_rect_size",
+        "ink",
+        "paper",
+        "accent"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_get",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_gray",
+      "args": [
+        "base_size",
+        "base_family",
+        "header_family",
+        "base_line_size",
+        "base_rect_size",
+        "ink",
+        "paper",
+        "accent"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_grey",
+      "args": [
+        "base_size",
+        "base_family",
+        "header_family",
+        "base_line_size",
+        "base_rect_size",
+        "ink",
+        "paper",
+        "accent"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_light",
+      "args": [
+        "base_size",
+        "base_family",
+        "header_family",
+        "base_line_size",
+        "base_rect_size",
+        "ink",
+        "paper",
+        "accent"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_linedraw",
+      "args": [
+        "base_size",
+        "base_family",
+        "header_family",
+        "base_line_size",
+        "base_rect_size",
+        "ink",
+        "paper",
+        "accent"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_minimal",
+      "args": [
+        "base_size",
+        "base_family",
+        "header_family",
+        "base_line_size",
+        "base_rect_size",
+        "ink",
+        "paper",
+        "accent"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_replace",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_set",
+      "args": [
+        "new"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_sub_axis",
+      "args": [
+        "title",
+        "text",
+        "ticks",
+        "ticks.length",
+        "line",
+        "minor.ticks.length"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_sub_axis_bottom",
+      "args": [
+        "title",
+        "text",
+        "ticks",
+        "ticks.length",
+        "line",
+        "minor.ticks",
+        "minor.ticks.length"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_sub_axis_left",
+      "args": [
+        "title",
+        "text",
+        "ticks",
+        "ticks.length",
+        "line",
+        "minor.ticks",
+        "minor.ticks.length"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_sub_axis_right",
+      "args": [
+        "title",
+        "text",
+        "ticks",
+        "ticks.length",
+        "line",
+        "minor.ticks",
+        "minor.ticks.length"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_sub_axis_top",
+      "args": [
+        "title",
+        "text",
+        "ticks",
+        "ticks.length",
+        "line",
+        "minor.ticks",
+        "minor.ticks.length"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_sub_axis_x",
+      "args": [
+        "title",
+        "text",
+        "ticks",
+        "ticks.length",
+        "line",
+        "minor.ticks.length"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_sub_axis_y",
+      "args": [
+        "title",
+        "text",
+        "ticks",
+        "ticks.length",
+        "line",
+        "minor.ticks.length"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_sub_legend",
+      "args": [
+        "text",
+        "text.position",
+        "title",
+        "title.position",
+        "background",
+        "frame",
+        "ticks",
+        "ticks.length",
+        "axis.line",
+        "spacing",
+        "spacing.x",
+        "spacing.y",
+        "margin",
+        "key",
+        "key.size",
+        "key.height",
+        "key.width",
+        "key.spacing",
+        "key.spacing.x",
+        "key.spacing.y",
+        "key.justification",
+        "byrow",
+        "position",
+        "direction",
+        "location",
+        "position.inside",
+        "justification",
+        "justification.top",
+        "justification.bottom",
+        "justification.left",
+        "justification.right",
+        "justification.inside",
+        "box",
+        "box.just",
+        "box.margin",
+        "box.background",
+        "box.spacing"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_sub_panel",
+      "args": [
+        "background",
+        "border",
+        "widths",
+        "heights",
+        "spacing",
+        "spacing.x",
+        "spacing.y",
+        "grid",
+        "grid.major",
+        "grid.minor",
+        "grid.major.x",
+        "grid.major.y",
+        "grid.minor.x",
+        "grid.minor.y",
+        "ontop"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_sub_plot",
+      "args": [
+        "background",
+        "title",
+        "title.position",
+        "subtitle",
+        "caption",
+        "caption.position",
+        "tag",
+        "tag.position",
+        "tag.location",
+        "margin"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "theme_sub_strip",
+      "args": [
+        "background",
+        "background.x",
+        "background.y",
+        "clip",
+        "placement",
+        "text",
+        "text.x",
+        "text.x.bottom",
+        "text.x.top",
+        "text.y",
+        "text.y.left",
+        "text.y.right",
+        "switch.pad.grid",
+        "switch.pad.wrap"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_test",
+      "args": [
+        "base_size",
+        "base_family",
+        "header_family",
+        "base_line_size",
+        "base_rect_size",
+        "ink",
+        "paper",
+        "accent"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "theme_update",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "theme_void",
+      "args": [
+        "base_size",
+        "base_family",
+        "header_family",
+        "base_line_size",
+        "base_rect_size",
+        "ink",
+        "paper",
+        "accent"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "transform_position",
+      "args": [
+        "df",
+        "trans_x",
+        "trans_y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "translate_shape_string",
+      "args": [
+        "shape_string"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "unit",
+      "args": [
+        "x",
+        "units",
+        "data"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "update_geom_defaults",
+      "args": [
+        "geom",
+        "new"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "update_ggplot",
+      "args": [
+        "object",
+        "plot"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "update_labels",
+      "args": [
+        "p",
+        "labels"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "update_stat_defaults",
+      "args": [
+        "stat",
+        "new"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "update_theme",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "vars",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "waiver",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "wrap_dims",
+      "args": [
+        "n",
+        "nrow",
+        "ncol"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "xlab",
+      "args": [
+        "label"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "xlim",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "ylab",
+      "args": [
+        "label"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "ylim",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "zeroGrob",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    }
+  ]
+}

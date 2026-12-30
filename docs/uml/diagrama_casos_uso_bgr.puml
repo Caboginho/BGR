@@ -1,0 +1,41 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+
+actor "Usuario" as Usuario
+actor "Usuario Avancado" as Avancado
+
+rectangle "BGR" {
+  usecase "Montar pipeline visual" as UC1
+  usecase "Carregar dados" as UC2
+  usecase "Transformar dados" as UC3
+  usecase "Executar analise estatistica" as UC4
+  usecase "Gerar graficos" as UC5
+  usecase "Visualizar script,\nlogs, tabelas e previews" as UC6
+  usecase "Exportar artefatos\nreproduziveis" as UC7
+  usecase "Salvar e abrir pipeline" as UC8
+  usecase "Usar exemplos guiados" as UC9
+  usecase "Abrir manual e ajuda" as UC10
+  usecase "Gerar auto-blocos\na partir de pacotes R" as UC11
+  usecase "Sincronizar pacotes R\ninstalados" as UC12
+}
+
+Usuario --> UC1
+Usuario --> UC2
+Usuario --> UC3
+Usuario --> UC4
+Usuario --> UC5
+Usuario --> UC6
+Usuario --> UC7
+Usuario --> UC8
+Usuario --> UC9
+Usuario --> UC10
+
+Avancado --> UC11
+Avancado --> UC12
+
+UC4 .> UC6 : <<include>>
+UC5 .> UC6 : <<include>>
+UC7 .> UC6 : <<include>>
+UC11 .> UC12 : <<include>>
+@enduml

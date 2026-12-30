@@ -1,0 +1,521 @@
+{
+  "package": "boot",
+  "package_version": "1.3.31",
+  "generated_at": "2026-03-23T12:34:49.784307",
+  "functions": [
+    {
+      "name": "abc.ci",
+      "args": [
+        "data",
+        "statistic",
+        "index",
+        "strata",
+        "conf",
+        "eps"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "boot",
+      "args": [
+        "data",
+        "statistic",
+        "R",
+        "sim",
+        "stype",
+        "strata",
+        "L",
+        "m",
+        "weights",
+        "ran.gen",
+        "mle",
+        "simple",
+        "parallel",
+        "ncpus",
+        "cl"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "boot.array",
+      "args": [
+        "boot.out",
+        "indices"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "boot.ci",
+      "args": [
+        "boot.out",
+        "conf",
+        "type",
+        "index",
+        "var.t0",
+        "var.t",
+        "t0",
+        "t",
+        "L",
+        "h",
+        "hdot",
+        "hinv"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "censboot",
+      "args": [
+        "data",
+        "statistic",
+        "R",
+        "F.surv",
+        "G.surv",
+        "strata",
+        "sim",
+        "cox",
+        "index",
+        "parallel",
+        "ncpus",
+        "cl"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "control",
+      "args": [
+        "boot.out",
+        "L",
+        "distn",
+        "index",
+        "t0",
+        "t",
+        "bias.adj",
+        "alpha"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "corr",
+      "args": [
+        "d",
+        "w"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "cum3",
+      "args": [
+        "a",
+        "b",
+        "c",
+        "unbiased"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cv.glm",
+      "args": [
+        "data",
+        "glmfit",
+        "cost",
+        "K"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "EEF.profile",
+      "args": [
+        "y",
+        "tmin",
+        "tmax",
+        "n.t",
+        "u"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "EL.profile",
+      "args": [
+        "y",
+        "tmin",
+        "tmax",
+        "n.t",
+        "u"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "empinf",
+      "args": [
+        "boot.out",
+        "data",
+        "statistic",
+        "type",
+        "stype",
+        "index",
+        "t",
+        "strata",
+        "eps"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "envelope",
+      "args": [
+        "boot.out",
+        "mat",
+        "level",
+        "index"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "exp.tilt",
+      "args": [
+        "L",
+        "theta",
+        "t0",
+        "lambda",
+        "strata"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "freq.array",
+      "args": [
+        "i.array"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "glm.diag",
+      "args": [
+        "glmfit"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "glm.diag.plots",
+      "args": [
+        "glmfit",
+        "glmdiag",
+        "subset",
+        "iden",
+        "labels",
+        "ret"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "imp.moments",
+      "args": [
+        "boot.out",
+        "index",
+        "t",
+        "w",
+        "def",
+        "q"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "imp.prob",
+      "args": [
+        "boot.out",
+        "index",
+        "t0",
+        "t",
+        "w",
+        "def",
+        "q"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "imp.quantile",
+      "args": [
+        "boot.out",
+        "alpha",
+        "index",
+        "t",
+        "w",
+        "def",
+        "q"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "imp.weights",
+      "args": [
+        "boot.out",
+        "def",
+        "q"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "inv.logit",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "jack.after.boot",
+      "args": [
+        "boot.out",
+        "index",
+        "t",
+        "L",
+        "useJ",
+        "stinf",
+        "alpha",
+        "main",
+        "ylab"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "k3.linear",
+      "args": [
+        "L",
+        "strata"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "lik.CI",
+      "args": [
+        "like",
+        "lim"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "linear.approx",
+      "args": [
+        "boot.out",
+        "L",
+        "index",
+        "type",
+        "t0",
+        "t"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "logit",
+      "args": [
+        "p"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "nested.corr",
+      "args": [
+        "data",
+        "w",
+        "t0",
+        "M"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "norm.ci",
+      "args": [
+        "boot.out",
+        "conf",
+        "index",
+        "var.t0",
+        "t0",
+        "t",
+        "L",
+        "h",
+        "hdot",
+        "hinv"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "saddle",
+      "args": [
+        "A",
+        "u",
+        "wdist",
+        "type",
+        "d",
+        "d1",
+        "init",
+        "mu",
+        "LR",
+        "strata",
+        "K.adj",
+        "K2"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "saddle.distn",
+      "args": [
+        "A",
+        "u",
+        "alpha",
+        "wdist",
+        "type",
+        "npts",
+        "t",
+        "t0",
+        "init",
+        "mu",
+        "LR",
+        "strata"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "simplex",
+      "args": [
+        "a",
+        "A1",
+        "b1",
+        "A2",
+        "b2",
+        "A3",
+        "b3",
+        "maxi",
+        "n.iter",
+        "eps"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "smooth.f",
+      "args": [
+        "theta",
+        "boot.out",
+        "index",
+        "t",
+        "width"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "tilt.boot",
+      "args": [
+        "data",
+        "statistic",
+        "R",
+        "sim",
+        "stype",
+        "strata",
+        "L",
+        "theta",
+        "alpha",
+        "tilt",
+        "width",
+        "index"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "tsboot",
+      "args": [
+        "tseries",
+        "statistic",
+        "R",
+        "l",
+        "sim",
+        "endcorr",
+        "n.sim",
+        "orig.t",
+        "ran.gen",
+        "ran.args",
+        "norm",
+        "parallel",
+        "ncpus",
+        "cl"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "var.linear",
+      "args": [
+        "L",
+        "strata"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    }
+  ]
+}

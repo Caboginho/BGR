@@ -1,0 +1,2912 @@
+{
+  "package": "utils",
+  "package_version": "4.5.1",
+  "generated_at": "2026-03-23T12:36:39.680602",
+  "functions": [
+    {
+      "name": "adist",
+      "args": [
+        "x",
+        "y",
+        "costs",
+        "counts",
+        "fixed",
+        "partial",
+        "ignore.case",
+        "useBytes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "alarm",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "apropos",
+      "args": [
+        "what",
+        "where",
+        "ignore.case",
+        "dot_internals",
+        "mode"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "aregexec",
+      "args": [
+        "pattern",
+        "text",
+        "max.distance",
+        "costs",
+        "ignore.case",
+        "fixed",
+        "useBytes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "argsAnywhere",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "arrangeWindows",
+      "args": [
+        "action",
+        "windows",
+        "preserve",
+        "outer"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Transformacoes"
+    },
+    {
+      "name": "as.person",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "as.personList",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "as.relistable",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "as.roman",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "asDateBuilt",
+      "args": [
+        "built"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "askYesNo",
+      "args": [
+        "msg",
+        "default",
+        "prompts"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "aspell",
+      "args": [
+        "files",
+        "filter",
+        "control",
+        "encoding",
+        "program",
+        "dictionaries"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "aspell_package_C_files",
+      "args": [
+        "dir",
+        "ignore",
+        "control",
+        "program",
+        "dictionaries"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "aspell_package_R_files",
+      "args": [
+        "dir",
+        "ignore",
+        "control",
+        "program",
+        "dictionaries"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "aspell_package_Rd_files",
+      "args": [
+        "dir",
+        "drop",
+        "control",
+        "program",
+        "dictionaries"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "aspell_package_vignettes",
+      "args": [
+        "dir",
+        "control",
+        "program",
+        "dictionaries"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "aspell_write_personal_dictionary_file",
+      "args": [
+        "x",
+        "out",
+        "language",
+        "program"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Exportacao"
+    },
+    {
+      "name": "assignInMyNamespace",
+      "args": [
+        "x",
+        "value"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "assignInNamespace",
+      "args": [
+        "x",
+        "value",
+        "ns",
+        "pos",
+        "envir"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "available.packages",
+      "args": [
+        "contriburl",
+        "method",
+        "fields",
+        "type",
+        "filters",
+        "repos",
+        "ignore_repo_cache",
+        "max_repo_cache_age",
+        "cache_user_dir",
+        "quiet",
+        "verbose"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "bibentry",
+      "args": [
+        "bibtype",
+        "textVersion",
+        "header",
+        "footer",
+        "key",
+        "other",
+        "mheader",
+        "mfooter"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "browseEnv",
+      "args": [
+        "envir",
+        "pattern",
+        "excludepatt",
+        "html",
+        "expanded",
+        "properties",
+        "main",
+        "debugMe"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "browseURL",
+      "args": [
+        "url",
+        "browser",
+        "encodeIfNeeded"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "browseVignettes",
+      "args": [
+        "package",
+        "lib.loc",
+        "all"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "bug.report",
+      "args": [
+        "subject",
+        "address",
+        "file",
+        "package",
+        "lib.loc"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "capture.output",
+      "args": [
+        "file",
+        "append",
+        "type",
+        "split"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "changedFiles",
+      "args": [
+        "before",
+        "after",
+        "path",
+        "timestamp",
+        "check.file.info",
+        "md5sum",
+        "digest",
+        "full.names"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "charClass",
+      "args": [
+        "x",
+        "class"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "checkCRAN",
+      "args": [
+        "method"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "choose.dir",
+      "args": [
+        "default",
+        "caption"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "choose.files",
+      "args": [
+        "default",
+        "caption",
+        "multi",
+        "filters",
+        "index"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "chooseBioCmirror",
+      "args": [
+        "graphics",
+        "ind",
+        "local.only"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "chooseCRANmirror",
+      "args": [
+        "graphics",
+        "ind",
+        "local.only"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "citation",
+      "args": [
+        "package",
+        "lib.loc",
+        "auto"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cite",
+      "args": [
+        "keys",
+        "bib"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "citeNatbib",
+      "args": [
+        "keys",
+        "bib",
+        "textual",
+        "before",
+        "after",
+        "mode",
+        "abbreviate",
+        "longnamesfirst",
+        "bibpunct",
+        "previous"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "citEntry",
+      "args": [
+        "entry",
+        "textVersion",
+        "header",
+        "footer"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "citFooter",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "citHeader",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "close.socket",
+      "args": [
+        "socket"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "clrhash",
+      "args": [
+        "h"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "combn",
+      "args": [
+        "x",
+        "m",
+        "FUN",
+        "simplify"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "compareVersion",
+      "args": [
+        "a",
+        "b"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "contrib.url",
+      "args": [
+        "repos",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "count.fields",
+      "args": [
+        "file",
+        "sep",
+        "quote",
+        "skip",
+        "blank.lines.skip",
+        "comment.char"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "create.post",
+      "args": [
+        "instructions",
+        "description",
+        "subject",
+        "method",
+        "address",
+        "ccaddress",
+        "filename",
+        "info"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "data",
+      "args": [
+        "list",
+        "package",
+        "lib.loc",
+        "verbose",
+        "envir",
+        "overwrite"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "data.entry",
+      "args": [
+        "Modes",
+        "Names"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dataentry",
+      "args": [
+        "data",
+        "modes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "de",
+      "args": [
+        "Modes",
+        "Names"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "de.ncols",
+      "args": [
+        "inlist"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "de.restore",
+      "args": [
+        "inlist",
+        "ncols",
+        "coltypes",
+        "argnames",
+        "args"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "de.setup",
+      "args": [
+        "ilist",
+        "list.names",
+        "incols"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "debugcall",
+      "args": [
+        "call",
+        "once"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "debugger",
+      "args": [
+        "dump"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "demo",
+      "args": [
+        "topic",
+        "package",
+        "lib.loc",
+        "character.only",
+        "verbose",
+        "type",
+        "echo",
+        "ask",
+        "encoding"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "DLL.version",
+      "args": [
+        "path"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "download.file",
+      "args": [
+        "url",
+        "destfile",
+        "method",
+        "quiet",
+        "mode",
+        "cacheOK",
+        "extra",
+        "headers"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "download.packages",
+      "args": [
+        "pkgs",
+        "destdir",
+        "available",
+        "repos",
+        "contriburl",
+        "method",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "dump.frames",
+      "args": [
+        "dumpto",
+        "to.file",
+        "include.GlobalEnv"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "edit",
+      "args": [
+        "name"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "emacs",
+      "args": [
+        "name",
+        "file"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "example",
+      "args": [
+        "topic",
+        "package",
+        "lib.loc",
+        "character.only",
+        "give.lines",
+        "local",
+        "type",
+        "echo",
+        "verbose",
+        "setRNG",
+        "ask",
+        "prompt.prefix",
+        "catch.aborts",
+        "run.dontrun",
+        "run.donttest"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "file.edit",
+      "args": [
+        "title",
+        "editor",
+        "fileEncoding"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "file_test",
+      "args": [
+        "op",
+        "x",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "fileSnapshot",
+      "args": [
+        "path",
+        "file.info",
+        "timestamp",
+        "md5sum",
+        "digest",
+        "full.names"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "find",
+      "args": [
+        "what",
+        "mode",
+        "numeric",
+        "simple.words"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "findCRANmirror",
+      "args": [
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "findLineNum",
+      "args": [
+        "srcfile",
+        "line",
+        "nameonly",
+        "envir",
+        "lastenv"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "findMatches",
+      "args": [
+        "pattern",
+        "values",
+        "fuzzy",
+        "backtick"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "fix",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "fixInNamespace",
+      "args": [
+        "x",
+        "ns",
+        "pos",
+        "envir"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "flush.console",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "formatOL",
+      "args": [
+        "x",
+        "type",
+        "offset",
+        "start",
+        "width"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "formatUL",
+      "args": [
+        "x",
+        "label",
+        "offset",
+        "width"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getAnywhere",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getClipboardFormats",
+      "args": [
+        "numeric"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getCRANmirrors",
+      "args": [
+        "all",
+        "local.only"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getFromNamespace",
+      "args": [
+        "x",
+        "ns",
+        "pos",
+        "envir"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "gethash",
+      "args": [
+        "h",
+        "key",
+        "nomatch"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getIdentification",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getParseData",
+      "args": [
+        "x",
+        "includeText"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getParseText",
+      "args": [
+        "parseData",
+        "id"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getS3method",
+      "args": [
+        "f",
+        "class",
+        "optional",
+        "envir"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getSrcDirectory",
+      "args": [
+        "x",
+        "unique"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getSrcFilename",
+      "args": [
+        "x",
+        "full.names",
+        "unique"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getSrcLocation",
+      "args": [
+        "x",
+        "which",
+        "first"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getSrcref",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getTxtProgressBar",
+      "args": [
+        "pb"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "getWindowsHandle",
+      "args": [
+        "which"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getWindowsHandles",
+      "args": [
+        "which",
+        "pattern",
+        "minimized"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getWindowTitle",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "getWinProgressBar",
+      "args": [
+        "pb"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "glob2rx",
+      "args": [
+        "pattern",
+        "trim.head",
+        "trim.tail"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "globalVariables",
+      "args": [
+        "names",
+        "package",
+        "add"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "hashtab",
+      "args": [
+        "type",
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "hasName",
+      "args": [
+        "x",
+        "name"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "head",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "head.matrix",
+      "args": [
+        "x",
+        "n"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "help",
+      "args": [
+        "topic",
+        "package",
+        "lib.loc",
+        "verbose",
+        "try.all.packages",
+        "help_type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "help.request",
+      "args": [
+        "subject",
+        "address",
+        "file"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "help.search",
+      "args": [
+        "pattern",
+        "fields",
+        "apropos",
+        "keyword",
+        "whatis",
+        "ignore.case",
+        "package",
+        "lib.loc",
+        "help.db",
+        "verbose",
+        "rebuild",
+        "agrep",
+        "use_UTF8",
+        "types"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "help.start",
+      "args": [
+        "update",
+        "gui",
+        "browser",
+        "remote"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "history",
+      "args": [
+        "max.show",
+        "reverse",
+        "pattern"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "hsearch_db",
+      "args": [
+        "package",
+        "lib.loc",
+        "types",
+        "verbose",
+        "rebuild",
+        "use_UTF8"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "hsearch_db_concepts",
+      "args": [
+        "db"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "hsearch_db_keywords",
+      "args": [
+        "db"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "install.packages",
+      "args": [
+        "pkgs",
+        "lib",
+        "repos",
+        "contriburl",
+        "method",
+        "available",
+        "destdir",
+        "dependencies",
+        "type",
+        "configure.args",
+        "configure.vars",
+        "clean",
+        "Ncpus",
+        "verbose",
+        "libs_only",
+        "INSTALL_opts",
+        "quiet",
+        "keep_outputs"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "installed.packages",
+      "args": [
+        "lib.loc",
+        "priority",
+        "noCache",
+        "cache_user_dir",
+        "fields",
+        "subarch"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is.hashtab",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is.relistable",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "isS3method",
+      "args": [
+        "method",
+        "f",
+        "class",
+        "envir"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "isS3stdGeneric",
+      "args": [
+        "f"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "limitedLabels",
+      "args": [
+        "value",
+        "maxwidth"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "loadhistory",
+      "args": [
+        "file"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "loadRconsole",
+      "args": [
+        "file"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "localeToCharset",
+      "args": [
+        "locale"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "ls.str",
+      "args": [
+        "pos",
+        "name",
+        "envir",
+        "all.names",
+        "pattern",
+        "mode"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "lsf.str",
+      "args": [
+        "pos",
+        "envir"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "maintainer",
+      "args": [
+        "pkg"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "make.packages.html",
+      "args": [
+        "lib.loc",
+        "temp",
+        "verbose",
+        "docdir"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "make.socket",
+      "args": [
+        "host",
+        "port",
+        "fail",
+        "server"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "makeRweaveLatexCodeRunner",
+      "args": [
+        "evalFunc"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "maphash",
+      "args": [
+        "h",
+        "FUN"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "memory.limit",
+      "args": [
+        "size"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "memory.size",
+      "args": [
+        "max"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "menu",
+      "args": [
+        "choices",
+        "graphics",
+        "title"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "methods",
+      "args": [
+        "generic.function",
+        "class",
+        "all.names",
+        "dropPath"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "mirror2html",
+      "args": [
+        "mirrors",
+        "file",
+        "head",
+        "foot"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "modifyList",
+      "args": [
+        "x",
+        "val",
+        "keep.null"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "new.packages",
+      "args": [
+        "lib.loc",
+        "repos",
+        "contriburl",
+        "instPkgs",
+        "method",
+        "available",
+        "ask",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "news",
+      "args": [
+        "query",
+        "package",
+        "lib.loc",
+        "format",
+        "reader",
+        "db"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "numhash",
+      "args": [
+        "h"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "object.size",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "old.packages",
+      "args": [
+        "lib.loc",
+        "repos",
+        "contriburl",
+        "instPkgs",
+        "method",
+        "available",
+        "checkBuilt",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "package.skeleton",
+      "args": [
+        "name",
+        "list",
+        "environment",
+        "path",
+        "force",
+        "code_files",
+        "encoding"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "packageDate",
+      "args": [
+        "pkg",
+        "lib.loc",
+        "date.fields",
+        "tryFormats",
+        "desc"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "packageDescription",
+      "args": [
+        "pkg",
+        "lib.loc",
+        "fields",
+        "drop",
+        "encoding"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "packageName",
+      "args": [
+        "env"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "packageStatus",
+      "args": [
+        "lib.loc",
+        "repositories",
+        "method",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "packageVersion",
+      "args": [
+        "pkg",
+        "lib.loc"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "page",
+      "args": [
+        "x",
+        "method"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "person",
+      "args": [
+        "given",
+        "family",
+        "middle",
+        "email",
+        "role",
+        "comment",
+        "first",
+        "last"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "personList",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "pico",
+      "args": [
+        "name",
+        "file"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "process.events",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "prompt",
+      "args": [
+        "object",
+        "filename",
+        "name"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "promptData",
+      "args": [
+        "object",
+        "filename",
+        "name"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "promptImport",
+      "args": [
+        "object",
+        "filename",
+        "name",
+        "importedFrom",
+        "importPage"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "promptPackage",
+      "args": [
+        "package",
+        "lib.loc",
+        "filename",
+        "name",
+        "final"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rc.getOption",
+      "args": [
+        "name"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rc.options",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rc.settings",
+      "args": [
+        "ops",
+        "ns",
+        "args",
+        "dots",
+        "func",
+        "ipck",
+        "S3",
+        "data",
+        "help",
+        "argdb",
+        "fuzzy",
+        "quotes",
+        "files",
+        "backtick"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rc.status",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "read.csv",
+      "args": [
+        "file",
+        "header",
+        "sep",
+        "quote",
+        "dec",
+        "fill",
+        "comment.char"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "read.csv2",
+      "args": [
+        "file",
+        "header",
+        "sep",
+        "quote",
+        "dec",
+        "fill",
+        "comment.char"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "read.delim",
+      "args": [
+        "file",
+        "header",
+        "sep",
+        "quote",
+        "dec",
+        "fill",
+        "comment.char"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "read.delim2",
+      "args": [
+        "file",
+        "header",
+        "sep",
+        "quote",
+        "dec",
+        "fill",
+        "comment.char"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "read.DIF",
+      "args": [
+        "file",
+        "header",
+        "dec",
+        "numerals",
+        "row.names",
+        "col.names",
+        "as.is",
+        "na.strings",
+        "colClasses",
+        "nrows",
+        "skip",
+        "check.names",
+        "blank.lines.skip",
+        "stringsAsFactors",
+        "transpose",
+        "fileEncoding"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "read.fortran",
+      "args": [
+        "file",
+        "format",
+        "as.is",
+        "colClasses"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "read.fwf",
+      "args": [
+        "file",
+        "widths",
+        "header",
+        "sep",
+        "skip",
+        "row.names",
+        "col.names",
+        "n",
+        "buffersize",
+        "fileEncoding"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "read.socket",
+      "args": [
+        "socket",
+        "maxlen",
+        "loop"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "read.table",
+      "args": [
+        "file",
+        "header",
+        "sep",
+        "quote",
+        "dec",
+        "numerals",
+        "row.names",
+        "col.names",
+        "as.is",
+        "tryLogical",
+        "na.strings",
+        "colClasses",
+        "nrows",
+        "skip",
+        "check.names",
+        "fill",
+        "strip.white",
+        "blank.lines.skip",
+        "comment.char",
+        "allowEscapes",
+        "flush",
+        "stringsAsFactors",
+        "fileEncoding",
+        "encoding",
+        "text",
+        "skipNul"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "readCitationFile",
+      "args": [
+        "file",
+        "meta"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "readClipboard",
+      "args": [
+        "format",
+        "raw"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "readRegistry",
+      "args": [
+        "key",
+        "hive",
+        "maxdepth",
+        "view"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Entradas"
+    },
+    {
+      "name": "recover",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "relist",
+      "args": [
+        "flesh",
+        "skeleton"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "remhash",
+      "args": [
+        "h",
+        "key"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "remove.packages",
+      "args": [
+        "pkgs",
+        "lib"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "removeSource",
+      "args": [
+        "fn"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "Rprof",
+      "args": [
+        "filename",
+        "append",
+        "interval",
+        "memory.profiling",
+        "gc.profiling",
+        "line.profiling",
+        "filter.callframes",
+        "numfiles",
+        "bufsize",
+        "event"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "Rprofmem",
+      "args": [
+        "filename",
+        "append",
+        "threshold"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "RShowDoc",
+      "args": [
+        "what",
+        "type",
+        "package"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "RSiteSearch",
+      "args": [
+        "string",
+        "restrict",
+        "format",
+        "sortby",
+        "matchesPerPage",
+        "words"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rtags",
+      "args": [
+        "path",
+        "pattern",
+        "recursive",
+        "src",
+        "keep.re",
+        "ofile",
+        "append",
+        "verbose",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "Rtangle",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "RtangleFinish",
+      "args": [
+        "object",
+        "error"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "RtangleRuncode",
+      "args": [
+        "object",
+        "chunk",
+        "options"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "RtangleSetup",
+      "args": [
+        "file",
+        "syntax",
+        "output",
+        "annotate",
+        "split",
+        "quiet",
+        "drop.evalFALSE"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "RtangleWritedoc",
+      "args": [
+        "object",
+        "chunk"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Exportacao"
+    },
+    {
+      "name": "RweaveChunkPrefix",
+      "args": [
+        "options"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "RweaveEvalWithOpt",
+      "args": [
+        "expr",
+        "options"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "RweaveLatex",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "RweaveLatexFinish",
+      "args": [
+        "object",
+        "error"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "RweaveLatexOptions",
+      "args": [
+        "options"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "RweaveLatexSetup",
+      "args": [
+        "file",
+        "syntax",
+        "output",
+        "quiet",
+        "debug",
+        "stylepath"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "RweaveLatexWritedoc",
+      "args": [
+        "object",
+        "chunk"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Exportacao"
+    },
+    {
+      "name": "RweaveTryStop",
+      "args": [
+        "err",
+        "options"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "savehistory",
+      "args": [
+        "file"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "select.list",
+      "args": [
+        "choices",
+        "preselect",
+        "multiple",
+        "title",
+        "graphics"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Transformacoes"
+    },
+    {
+      "name": "sessionInfo",
+      "args": [
+        "package"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setBreakpoint",
+      "args": [
+        "srcfile",
+        "line",
+        "nameonly",
+        "envir",
+        "lastenv",
+        "verbose",
+        "tracer",
+        "print",
+        "clear"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "sethash",
+      "args": [
+        "h",
+        "key",
+        "value"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setInternet2",
+      "args": [
+        "use"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setRepositories",
+      "args": [
+        "graphics",
+        "ind",
+        "addURLs",
+        "name"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setStatusBar",
+      "args": [
+        "text"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "setTxtProgressBar",
+      "args": [
+        "pb",
+        "value",
+        "title",
+        "label"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "setWindowTitle",
+      "args": [
+        "suffix",
+        "title"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "setWinProgressBar",
+      "args": [
+        "pb",
+        "value",
+        "title",
+        "label"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "shortPathName",
+      "args": [
+        "path"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stack",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "Stangle",
+      "args": [
+        "file",
+        "driver",
+        "syntax",
+        "encoding"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "str",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "strcapture",
+      "args": [
+        "pattern",
+        "x",
+        "proto",
+        "perl",
+        "useBytes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "strOptions",
+      "args": [
+        "strict.width",
+        "digits.d",
+        "vec.len",
+        "list.len",
+        "deparse.lines",
+        "drop.deparse.attr",
+        "formatNum"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "summaryRprof",
+      "args": [
+        "filename",
+        "chunksize",
+        "memory",
+        "lines",
+        "index",
+        "diff",
+        "exclude",
+        "basenames"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "suppressForeignCheck",
+      "args": [
+        "names",
+        "package",
+        "add"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "Sweave",
+      "args": [
+        "file",
+        "driver",
+        "syntax",
+        "encoding"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "SweaveHooks",
+      "args": [
+        "options",
+        "run",
+        "envir"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "SweaveSyntConv",
+      "args": [
+        "file",
+        "syntax",
+        "output"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "tail",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "tail.matrix",
+      "args": [
+        "x",
+        "n",
+        "keepnums",
+        "addrownums"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "tar",
+      "args": [
+        "tarfile",
+        "files",
+        "compression",
+        "compression_level",
+        "tar",
+        "extra_flags"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "timestamp",
+      "args": [
+        "stamp",
+        "prefix",
+        "suffix",
+        "quiet"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "toBibtex",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "toLatex",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "txtProgressBar",
+      "args": [
+        "min",
+        "max",
+        "initial",
+        "char",
+        "width",
+        "title",
+        "label",
+        "style",
+        "file"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "type.convert",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "typhash",
+      "args": [
+        "h"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "undebugcall",
+      "args": [
+        "call"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "unstack",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "untar",
+      "args": [
+        "tarfile",
+        "files",
+        "list",
+        "exdir",
+        "compressed",
+        "extras",
+        "verbose",
+        "restore_times",
+        "support_old_tars",
+        "tar"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "unzip",
+      "args": [
+        "zipfile",
+        "files",
+        "list",
+        "overwrite",
+        "junkpaths",
+        "exdir",
+        "unzip",
+        "setTimes"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "update.packages",
+      "args": [
+        "lib.loc",
+        "repos",
+        "contriburl",
+        "method",
+        "instlib",
+        "ask",
+        "available",
+        "oldPkgs",
+        "checkBuilt",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "upgrade",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "url.show",
+      "args": [
+        "url",
+        "title",
+        "file",
+        "delete.file",
+        "method"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "URLdecode",
+      "args": [
+        "URL"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "URLencode",
+      "args": [
+        "URL",
+        "reserved",
+        "repeated"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "vi",
+      "args": [
+        "name",
+        "file"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "View",
+      "args": [
+        "x",
+        "title"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "vignette",
+      "args": [
+        "topic",
+        "package",
+        "lib.loc",
+        "all"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "warnErrList",
+      "args": [
+        "x",
+        "warn",
+        "errValue"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "win.version",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "winDialog",
+      "args": [
+        "type",
+        "message"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "winDialogString",
+      "args": [
+        "message",
+        "default"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "winMenuAdd",
+      "args": [
+        "menuname"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "winMenuAddItem",
+      "args": [
+        "menuname",
+        "itemname",
+        "action"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "winMenuDel",
+      "args": [
+        "menuname"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "winMenuDelItem",
+      "args": [
+        "menuname",
+        "itemname"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "winMenuItems",
+      "args": [
+        "menuname"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "winMenuNames",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "winProgressBar",
+      "args": [
+        "title",
+        "label",
+        "min",
+        "max",
+        "initial",
+        "width"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "write.csv",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Exportacao"
+    },
+    {
+      "name": "write.csv2",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Exportacao"
+    },
+    {
+      "name": "write.socket",
+      "args": [
+        "socket",
+        "string"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Exportacao"
+    },
+    {
+      "name": "write.table",
+      "args": [
+        "x",
+        "file",
+        "append",
+        "quote",
+        "sep",
+        "eol",
+        "na",
+        "dec",
+        "row.names",
+        "col.names",
+        "qmethod",
+        "fileEncoding"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Exportacao"
+    },
+    {
+      "name": "writeClipboard",
+      "args": [
+        "str",
+        "format"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Exportacao"
+    },
+    {
+      "name": "xedit",
+      "args": [
+        "name",
+        "file"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "xemacs",
+      "args": [
+        "name",
+        "file"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "zip",
+      "args": [
+        "zipfile",
+        "files",
+        "flags",
+        "extras",
+        "zip"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "zip.unpack",
+      "args": [
+        "zipname",
+        "dest"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    }
+  ]
+}

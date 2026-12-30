@@ -1,0 +1,1344 @@
+{
+  "package": "graphics",
+  "package_version": "4.5.1",
+  "generated_at": "2026-03-23T12:35:31.807796",
+  "functions": [
+    {
+      "name": "abline",
+      "args": [
+        "a",
+        "b",
+        "h",
+        "v",
+        "reg",
+        "coef",
+        "untf"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "arrows",
+      "args": [
+        "x0",
+        "y0",
+        "x1",
+        "y1",
+        "length",
+        "angle",
+        "code",
+        "col",
+        "lty",
+        "lwd"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "assocplot",
+      "args": [
+        "x",
+        "col",
+        "space",
+        "main",
+        "xlab",
+        "ylab"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "axis",
+      "args": [
+        "side",
+        "at",
+        "labels",
+        "tick",
+        "line",
+        "pos",
+        "outer",
+        "font",
+        "lty",
+        "lwd",
+        "lwd.ticks",
+        "col",
+        "col.ticks",
+        "hadj",
+        "padj",
+        "gap.axis"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "Axis",
+      "args": [
+        "x",
+        "at",
+        "side",
+        "labels"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "axis.Date",
+      "args": [
+        "side",
+        "x",
+        "at",
+        "format",
+        "labels"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "axis.POSIXct",
+      "args": [
+        "side",
+        "x",
+        "at",
+        "format",
+        "labels"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "axTicks",
+      "args": [
+        "side",
+        "axp",
+        "usr",
+        "log",
+        "nintLog"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "barplot",
+      "args": [
+        "height"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "barplot.default",
+      "args": [
+        "height",
+        "width",
+        "space",
+        "names.arg",
+        "legend.text",
+        "beside",
+        "horiz",
+        "density",
+        "angle",
+        "col",
+        "border",
+        "main",
+        "sub",
+        "xlab",
+        "ylab",
+        "xlim",
+        "ylim",
+        "xpd",
+        "log",
+        "axes",
+        "axisnames",
+        "cex.axis",
+        "cex.names",
+        "inside",
+        "plot",
+        "axis.lty",
+        "offset",
+        "add",
+        "ann",
+        "args.legend"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "box",
+      "args": [
+        "which",
+        "lty"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "boxplot",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "boxplot.default",
+      "args": [
+        "x",
+        "range",
+        "width",
+        "varwidth",
+        "notch",
+        "outline",
+        "names",
+        "plot",
+        "border",
+        "col",
+        "log",
+        "pars",
+        "ann",
+        "horizontal",
+        "add",
+        "at"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "boxplot.matrix",
+      "args": [
+        "x",
+        "use.cols"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "bxp",
+      "args": [
+        "z",
+        "notch",
+        "width",
+        "varwidth",
+        "outline",
+        "notch.frac",
+        "log",
+        "border",
+        "pars",
+        "frame.plot",
+        "horizontal",
+        "ann",
+        "add",
+        "at",
+        "show.names"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cdplot",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "clip",
+      "args": [
+        "x1",
+        "x2",
+        "y1",
+        "y2"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "close.screen",
+      "args": [
+        "n",
+        "all.screens"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "co.intervals",
+      "args": [
+        "x",
+        "number",
+        "overlap"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "contour",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "contour.default",
+      "args": [
+        "x",
+        "y",
+        "z",
+        "nlevels",
+        "levels",
+        "labels",
+        "xlim",
+        "ylim",
+        "zlim",
+        "labcex",
+        "drawlabels",
+        "method",
+        "vfont",
+        "axes",
+        "frame.plot",
+        "col",
+        "lty",
+        "lwd",
+        "add"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coplot",
+      "args": [
+        "formula",
+        "data",
+        "given.values",
+        "panel",
+        "rows",
+        "columns",
+        "show.given",
+        "col",
+        "pch",
+        "bar.bg",
+        "xlab",
+        "ylab",
+        "subscripts",
+        "axlabels",
+        "number",
+        "overlap",
+        "xlim",
+        "ylim"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "curve",
+      "args": [
+        "expr",
+        "from",
+        "to",
+        "n",
+        "add",
+        "type",
+        "xname",
+        "xlab",
+        "ylab",
+        "log",
+        "xlim"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dotchart",
+      "args": [
+        "x",
+        "labels",
+        "groups",
+        "gdata",
+        "offset",
+        "ann",
+        "xaxt",
+        "frame.plot",
+        "log",
+        "cex",
+        "pt.cex",
+        "pch",
+        "gpch",
+        "bg",
+        "color",
+        "gcolor",
+        "lcolor",
+        "xlim",
+        "main",
+        "xlab",
+        "ylab"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "erase.screen",
+      "args": [
+        "n"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "filled.contour",
+      "args": [
+        "x",
+        "y",
+        "z",
+        "xlim",
+        "ylim",
+        "zlim",
+        "levels",
+        "nlevels",
+        "color.palette",
+        "col",
+        "plot.title",
+        "plot.axes",
+        "key.title",
+        "key.axes",
+        "key.border",
+        "asp",
+        "xaxs",
+        "yaxs",
+        "las",
+        "axes",
+        "frame.plot"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "fourfoldplot",
+      "args": [
+        "x",
+        "color",
+        "conf.level",
+        "std",
+        "margin",
+        "space",
+        "main",
+        "mfrow",
+        "mfcol"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "frame",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "grconvertX",
+      "args": [
+        "x",
+        "from",
+        "to"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "grconvertY",
+      "args": [
+        "y",
+        "from",
+        "to"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "grid",
+      "args": [
+        "nx",
+        "ny",
+        "col",
+        "lty",
+        "lwd",
+        "equilogs",
+        "nintLog"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "hist",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "hist.default",
+      "args": [
+        "x",
+        "breaks",
+        "freq",
+        "probability",
+        "include.lowest",
+        "right",
+        "fuzz",
+        "density",
+        "angle",
+        "col",
+        "border",
+        "main",
+        "xlim",
+        "ylim",
+        "xlab",
+        "ylab",
+        "axes",
+        "plot",
+        "labels",
+        "nclass",
+        "warn.unused"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "identify",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "image",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "image.default",
+      "args": [
+        "x",
+        "y",
+        "z",
+        "zlim",
+        "xlim",
+        "ylim",
+        "col",
+        "add",
+        "xaxs",
+        "yaxs",
+        "xlab",
+        "ylab",
+        "breaks",
+        "oldstyle",
+        "useRaster"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "layout",
+      "args": [
+        "mat",
+        "widths",
+        "heights",
+        "respect"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "layout.show",
+      "args": [
+        "n"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "lcm",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "legend",
+      "args": [
+        "x",
+        "y",
+        "legend",
+        "fill",
+        "col",
+        "border",
+        "lty",
+        "lwd",
+        "pch",
+        "angle",
+        "density",
+        "bty",
+        "bg",
+        "box.lwd",
+        "box.lty",
+        "box.col",
+        "pt.bg",
+        "cex",
+        "pt.cex",
+        "pt.lwd",
+        "xjust",
+        "yjust",
+        "x.intersp",
+        "y.intersp",
+        "adj",
+        "text.width",
+        "text.col",
+        "text.font",
+        "merge",
+        "trace",
+        "plot",
+        "ncol",
+        "horiz",
+        "title",
+        "inset",
+        "xpd",
+        "title.col",
+        "title.adj",
+        "title.cex",
+        "title.font",
+        "seg.len"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "lines",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "lines.default",
+      "args": [
+        "x",
+        "y",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "locator",
+      "args": [
+        "n",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "matlines",
+      "args": [
+        "x",
+        "y",
+        "type",
+        "lty",
+        "lwd",
+        "pch",
+        "col"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "matplot",
+      "args": [
+        "x",
+        "y",
+        "type",
+        "lty",
+        "lwd",
+        "lend",
+        "pch",
+        "col",
+        "cex",
+        "bg",
+        "xlab",
+        "ylab",
+        "xlim",
+        "ylim",
+        "log",
+        "add",
+        "verbose"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "matpoints",
+      "args": [
+        "x",
+        "y",
+        "type",
+        "lty",
+        "lwd",
+        "pch",
+        "col"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "mosaicplot",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "mtext",
+      "args": [
+        "text",
+        "side",
+        "line",
+        "outer",
+        "at",
+        "adj",
+        "padj",
+        "cex",
+        "col",
+        "font"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "pairs",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "pairs.default",
+      "args": [
+        "x",
+        "labels",
+        "panel",
+        "horInd",
+        "verInd",
+        "lower.panel",
+        "upper.panel",
+        "diag.panel",
+        "text.panel",
+        "label.pos",
+        "line.main",
+        "cex.labels",
+        "font.labels",
+        "row1attop",
+        "gap",
+        "log",
+        "horOdd",
+        "verOdd"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "panel.smooth",
+      "args": [
+        "x",
+        "y",
+        "col",
+        "bg",
+        "pch",
+        "cex",
+        "col.smooth",
+        "span",
+        "iter"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "par",
+      "args": [
+        "no.readonly"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "persp",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "pie",
+      "args": [
+        "x",
+        "labels",
+        "edges",
+        "radius",
+        "clockwise",
+        "init.angle",
+        "density",
+        "angle",
+        "col",
+        "border",
+        "lty",
+        "main"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "plot",
+      "args": [
+        "x",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "plot.default",
+      "args": [
+        "x",
+        "y",
+        "type",
+        "xlim",
+        "ylim",
+        "log",
+        "main",
+        "sub",
+        "xlab",
+        "ylab",
+        "ann",
+        "axes",
+        "frame.plot",
+        "panel.first",
+        "panel.last",
+        "asp",
+        "xgap.axis",
+        "ygap.axis"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "plot.design",
+      "args": [
+        "x",
+        "y",
+        "fun",
+        "data",
+        "ylim",
+        "xlab",
+        "ylab",
+        "main",
+        "ask",
+        "xaxt",
+        "axes",
+        "xtick"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "plot.function",
+      "args": [
+        "x",
+        "y",
+        "to",
+        "from",
+        "xlim",
+        "ylab"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "plot.new",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "plot.window",
+      "args": [
+        "xlim",
+        "ylim",
+        "log",
+        "asp"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "plot.xy",
+      "args": [
+        "xy",
+        "type",
+        "pch",
+        "lty",
+        "col",
+        "bg",
+        "cex",
+        "lwd"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "points",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "points.default",
+      "args": [
+        "x",
+        "y",
+        "type"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "polygon",
+      "args": [
+        "x",
+        "y",
+        "density",
+        "angle",
+        "border",
+        "col",
+        "lty",
+        "fillOddEven"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "polypath",
+      "args": [
+        "x",
+        "y",
+        "border",
+        "col",
+        "lty",
+        "rule"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rasterImage",
+      "args": [
+        "image",
+        "xleft",
+        "ybottom",
+        "xright",
+        "ytop",
+        "angle",
+        "interpolate"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rect",
+      "args": [
+        "xleft",
+        "ybottom",
+        "xright",
+        "ytop",
+        "density",
+        "angle",
+        "col",
+        "border",
+        "lty",
+        "lwd"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rug",
+      "args": [
+        "x",
+        "ticksize",
+        "side",
+        "lwd",
+        "col",
+        "quiet"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "screen",
+      "args": [
+        "n",
+        "new"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "segments",
+      "args": [
+        "x0",
+        "y0",
+        "x1",
+        "y1",
+        "col",
+        "lty",
+        "lwd"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "smoothScatter",
+      "args": [
+        "x",
+        "y",
+        "nbin",
+        "bandwidth",
+        "colramp",
+        "nrpoints",
+        "ret.selection",
+        "pch",
+        "cex",
+        "col",
+        "transformation",
+        "postPlotHook",
+        "xlab",
+        "ylab",
+        "xlim",
+        "ylim",
+        "xaxs",
+        "yaxs"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "spineplot",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "split.screen",
+      "args": [
+        "figs",
+        "screen",
+        "erase"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stars",
+      "args": [
+        "x",
+        "full",
+        "scale",
+        "radius",
+        "labels",
+        "locations",
+        "nrow",
+        "ncol",
+        "len",
+        "key.loc",
+        "key.labels",
+        "key.xpd",
+        "xlim",
+        "ylim",
+        "flip.labels",
+        "draw.segments",
+        "col.segments",
+        "col.stars",
+        "col.lines",
+        "axes",
+        "frame.plot",
+        "main",
+        "sub",
+        "xlab",
+        "ylab",
+        "cex",
+        "lwd",
+        "lty",
+        "xpd",
+        "mar",
+        "add",
+        "plot"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stem",
+      "args": [
+        "x",
+        "scale",
+        "width",
+        "atom"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "strheight",
+      "args": [
+        "s",
+        "units",
+        "cex",
+        "font",
+        "vfont"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "stripchart",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "strwidth",
+      "args": [
+        "s",
+        "units",
+        "cex",
+        "font",
+        "vfont"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "sunflowerplot",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Graficos"
+    },
+    {
+      "name": "symbols",
+      "args": [
+        "x",
+        "y",
+        "circles",
+        "squares",
+        "rectangles",
+        "stars",
+        "thermometers",
+        "boxplots",
+        "inches",
+        "add",
+        "fg",
+        "bg",
+        "xlab",
+        "ylab",
+        "main",
+        "xlim",
+        "ylim"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "text",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "text.default",
+      "args": [
+        "x",
+        "y",
+        "labels",
+        "adj",
+        "pos",
+        "offset",
+        "vfont",
+        "cex",
+        "col",
+        "font"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "title",
+      "args": [
+        "main",
+        "sub",
+        "xlab",
+        "ylab",
+        "line",
+        "outer"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "xinch",
+      "args": [
+        "x",
+        "warn.log"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "xspline",
+      "args": [
+        "x",
+        "y",
+        "shape",
+        "open",
+        "repEnds",
+        "draw",
+        "border",
+        "col"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "xyinch",
+      "args": [
+        "xy",
+        "warn.log"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "yinch",
+      "args": [
+        "y",
+        "warn.log"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    }
+  ]
+}

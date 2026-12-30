@@ -1,0 +1,1123 @@
+{
+  "package": "survival",
+  "package_version": "3.8.3",
+  "generated_at": "2026-03-23T12:36:28.209761",
+  "functions": [
+    {
+      "name": "aareg",
+      "args": [
+        "formula",
+        "data",
+        "weights",
+        "subset",
+        "na.action",
+        "qrtol",
+        "nmin",
+        "dfbeta",
+        "taper",
+        "test",
+        "cluster",
+        "model",
+        "x",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "aeqSurv",
+      "args": [
+        "x",
+        "tolerance"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "agexact.fit",
+      "args": [
+        "x",
+        "y",
+        "strata",
+        "offset",
+        "init",
+        "control",
+        "weights",
+        "method",
+        "rownames",
+        "resid",
+        "nocenter"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "agreg.fit",
+      "args": [
+        "x",
+        "y",
+        "strata",
+        "offset",
+        "init",
+        "control",
+        "weights",
+        "method",
+        "rownames",
+        "resid",
+        "nocenter"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "attrassign",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "basehaz",
+      "args": [
+        "fit",
+        "newdata",
+        "centered"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "bcloglog",
+      "args": [
+        "edge"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "blog",
+      "args": [
+        "edge"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "blogit",
+      "args": [
+        "edge"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "bprobit",
+      "args": [
+        "edge"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "brier",
+      "args": [
+        "fit",
+        "times",
+        "newdata",
+        "ties",
+        "detail",
+        "timefix",
+        "efron"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cch",
+      "args": [
+        "formula",
+        "data",
+        "subcoh",
+        "id",
+        "stratum",
+        "cohort.size",
+        "method",
+        "robust"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cipoisson",
+      "args": [
+        "k",
+        "time",
+        "p",
+        "method"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "clogit",
+      "args": [
+        "formula",
+        "data",
+        "weights",
+        "subset",
+        "na.action",
+        "method"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "cluster",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "concordance",
+      "args": [
+        "object"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "concordancefit",
+      "args": [
+        "y",
+        "x",
+        "strata",
+        "weights",
+        "ymin",
+        "ymax",
+        "timewt",
+        "cluster",
+        "influence",
+        "ranks",
+        "reverse",
+        "timefix",
+        "keepstrata",
+        "std.err"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "cox.zph",
+      "args": [
+        "fit",
+        "transform",
+        "terms",
+        "singledf",
+        "global"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coxph",
+      "args": [
+        "formula",
+        "data",
+        "weights",
+        "subset",
+        "na.action",
+        "init",
+        "control",
+        "ties",
+        "singular.ok",
+        "robust",
+        "model",
+        "x",
+        "y",
+        "tt",
+        "method",
+        "id",
+        "cluster",
+        "istate",
+        "statedata",
+        "nocenter"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coxph.control",
+      "args": [
+        "eps",
+        "toler.chol",
+        "iter.max",
+        "toler.inf",
+        "outer.max",
+        "timefix"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coxph.detail",
+      "args": [
+        "object",
+        "riskmat",
+        "rorder"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coxph.fit",
+      "args": [
+        "x",
+        "y",
+        "strata",
+        "offset",
+        "init",
+        "control",
+        "weights",
+        "method",
+        "rownames",
+        "resid",
+        "nocenter"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "coxph.wtest",
+      "args": [
+        "var",
+        "b",
+        "toler.chol"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "coxsurv.fit",
+      "args": [
+        "ctype",
+        "stype",
+        "se.fit",
+        "varmat",
+        "cluster",
+        "y",
+        "x",
+        "wt",
+        "risk",
+        "position",
+        "strata",
+        "oldid",
+        "y2",
+        "x2",
+        "risk2",
+        "strata2",
+        "id2",
+        "unlist"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "dsurvreg",
+      "args": [
+        "x",
+        "mean",
+        "scale",
+        "distribution",
+        "parms"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "finegray",
+      "args": [
+        "formula",
+        "data",
+        "weights",
+        "subset",
+        "na.action",
+        "etype",
+        "prefix",
+        "count",
+        "id",
+        "timefix"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "format.Surv",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "frailty",
+      "args": [
+        "x",
+        "distribution"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "frailty.gamma",
+      "args": [
+        "x",
+        "sparse",
+        "theta",
+        "df",
+        "eps",
+        "method"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "frailty.gaussian",
+      "args": [
+        "x",
+        "sparse",
+        "theta",
+        "df",
+        "method"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "frailty.t",
+      "args": [
+        "x",
+        "sparse",
+        "theta",
+        "df",
+        "eps",
+        "tdf",
+        "method"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "fromtimeline",
+      "args": [
+        "formula",
+        "data",
+        "id",
+        "istate"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is.na.Surv",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is.ratetable",
+      "args": [
+        "x",
+        "verbose"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "is.Surv",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "match.ratetable",
+      "args": [
+        "R",
+        "ratetable"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "neardate",
+      "args": [
+        "id1",
+        "id2",
+        "y1",
+        "y2",
+        "best",
+        "nomatch"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "nsk",
+      "args": [
+        "x",
+        "df",
+        "knots",
+        "intercept",
+        "b",
+        "Boundary.knots"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "pseudo",
+      "args": [
+        "fit",
+        "times",
+        "type",
+        "collapse",
+        "data.frame"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "pspline",
+      "args": [
+        "x",
+        "df",
+        "theta",
+        "nterm",
+        "degree",
+        "eps",
+        "method",
+        "Boundary.knots",
+        "intercept",
+        "penalty",
+        "combine"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "psurvreg",
+      "args": [
+        "q",
+        "mean",
+        "scale",
+        "distribution",
+        "parms"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "pyears",
+      "args": [
+        "formula",
+        "data",
+        "weights",
+        "subset",
+        "na.action",
+        "rmap",
+        "ratetable",
+        "scale",
+        "expect",
+        "model",
+        "x",
+        "y",
+        "data.frame"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "qsurvreg",
+      "args": [
+        "p",
+        "mean",
+        "scale",
+        "distribution",
+        "parms"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "ratetable",
+      "args": [],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "ratetableDate",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "ridge",
+      "args": [
+        "theta",
+        "df",
+        "eps",
+        "scale"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "royston",
+      "args": [
+        "fit",
+        "newdata",
+        "ties",
+        "adjust"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rsurvreg",
+      "args": [
+        "n",
+        "mean",
+        "scale",
+        "distribution",
+        "parms"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "rttright",
+      "args": [
+        "formula",
+        "data",
+        "weights",
+        "subset",
+        "na.action",
+        "times",
+        "id",
+        "timefix",
+        "renorm"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "statefig",
+      "args": [
+        "layout",
+        "connect",
+        "margin",
+        "box",
+        "cex",
+        "col",
+        "lwd",
+        "lty",
+        "bcol",
+        "acol",
+        "alwd",
+        "alty",
+        "offset"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "strata",
+      "args": [
+        "na.group",
+        "shortlabel",
+        "sep"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "Surv",
+      "args": [
+        "time",
+        "time2",
+        "event",
+        "type",
+        "origin"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "Surv2",
+      "args": [
+        "time",
+        "event",
+        "repeated"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "Surv2data",
+      "args": [
+        "formula",
+        "data",
+        "subset",
+        "id"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "survcheck",
+      "args": [
+        "formula",
+        "data",
+        "subset",
+        "na.action",
+        "id",
+        "istate",
+        "istate0",
+        "timefix"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "survConcordance",
+      "args": [
+        "formula",
+        "data",
+        "weights",
+        "subset",
+        "na.action"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "survConcordance.fit",
+      "args": [
+        "y",
+        "x",
+        "strata",
+        "weight"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "survcondense",
+      "args": [
+        "formula",
+        "data",
+        "subset",
+        "weights",
+        "na.action",
+        "id",
+        "start",
+        "end",
+        "event"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "survdiff",
+      "args": [
+        "formula",
+        "data",
+        "subset",
+        "na.action",
+        "rho",
+        "timefix"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "survexp",
+      "args": [
+        "formula",
+        "data",
+        "weights",
+        "subset",
+        "na.action",
+        "rmap",
+        "times",
+        "method",
+        "cohort",
+        "conditional",
+        "ratetable",
+        "scale",
+        "se.fit",
+        "model",
+        "x",
+        "y"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "survfit",
+      "args": [
+        "formula"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "survfit.formula",
+      "args": [
+        "formula",
+        "data",
+        "weights",
+        "subset",
+        "na.action",
+        "stype",
+        "ctype",
+        "id",
+        "cluster",
+        "robust",
+        "istate",
+        "timefix",
+        "etype",
+        "model",
+        "error",
+        "entry",
+        "time0"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "survfit0",
+      "args": [
+        "x"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "survfitcoxph.fit",
+      "args": [
+        "y",
+        "x",
+        "wt",
+        "x2",
+        "risk",
+        "newrisk",
+        "strata",
+        "se.fit",
+        "survtype",
+        "vartype",
+        "varmat",
+        "id",
+        "y2",
+        "strata2",
+        "unlist"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "survfitKM",
+      "args": [
+        "x",
+        "y",
+        "weights",
+        "stype",
+        "ctype",
+        "se.fit",
+        "conf.int",
+        "conf.type",
+        "conf.lower",
+        "start.time",
+        "id",
+        "cluster",
+        "robust",
+        "influence",
+        "type",
+        "entry",
+        "time0"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "survobrien",
+      "args": [
+        "formula",
+        "data",
+        "subset",
+        "na.action",
+        "transform"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "survpenal.fit",
+      "args": [
+        "x",
+        "y",
+        "weights",
+        "offset",
+        "init",
+        "controlvals",
+        "dist",
+        "scale",
+        "nstrat",
+        "strata",
+        "pcols",
+        "pattr",
+        "assign",
+        "parms"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "survreg",
+      "args": [
+        "formula",
+        "data",
+        "weights",
+        "subset",
+        "na.action",
+        "dist",
+        "init",
+        "scale",
+        "control",
+        "parms",
+        "model",
+        "x",
+        "y",
+        "robust",
+        "cluster",
+        "score"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "survreg.control",
+      "args": [
+        "maxiter",
+        "rel.tolerance",
+        "toler.chol",
+        "iter.max",
+        "debug",
+        "outer.max"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "survreg.fit",
+      "args": [
+        "x",
+        "y",
+        "weights",
+        "offset",
+        "init",
+        "controlvals",
+        "dist",
+        "scale",
+        "nstrat",
+        "strata",
+        "parms",
+        "assign"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "survregDtest",
+      "args": [
+        "dlist",
+        "verbose"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Estatistica"
+    },
+    {
+      "name": "survSplit",
+      "args": [
+        "formula",
+        "data",
+        "subset",
+        "na.action",
+        "cut",
+        "start",
+        "id",
+        "zero",
+        "episode",
+        "end",
+        "event"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "tcut",
+      "args": [
+        "x",
+        "breaks",
+        "labels",
+        "scale"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "tmerge",
+      "args": [
+        "data1",
+        "data2",
+        "id",
+        "tstart",
+        "tstop",
+        "options"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Transformacoes"
+    },
+    {
+      "name": "totimeline",
+      "args": [
+        "formula",
+        "data",
+        "id",
+        "istate"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "untangle.specials",
+      "args": [
+        "tt",
+        "special",
+        "order"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "yates",
+      "args": [
+        "fit",
+        "term",
+        "population",
+        "levels",
+        "test",
+        "predict",
+        "options",
+        "nsim",
+        "method"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    },
+    {
+      "name": "yates_setup",
+      "args": [
+        "fit"
+      ],
+      "title": "",
+      "help": "",
+      "category": "Outros"
+    }
+  ]
+}
